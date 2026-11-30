@@ -94,7 +94,7 @@ EM12,anxiety,proprioceptive,0,AI-generated judgment,generated,semantic judgment
 EM13,resentment,proprioceptive,0,AI-generated judgment,generated,semantic judgment
 EM14,nostalgia,proprioceptive,0,AI-generated judgment,generated,semantic judgment
 EM15,warmth,proprioceptive,0,AI-generated judgment,generated,semantic judgment
-EM16,heaviness,proprioceptive,2,AI-generated judgment,generated,semantic judgment
+EM16,heaviness,proprioceptive,0,AI-generated judgment,generated,semantic judgment
 EM17,freeze,proprioceptive,1,AI-generated judgment,generated,semantic judgment
 EM18,flood,proprioceptive,0,AI-generated judgment,generated,semantic judgment
 EM19,sting,proprioceptive,0,AI-generated judgment,generated,semantic judgment
@@ -134,8 +134,8 @@ EM12,anxiety,social,2,Diveica Socialness Mean,sourced,raw mean converted to a 0-
 EM13,resentment,social,1,Diveica Socialness Mean,sourced,raw mean converted to a 0-2 bin
 EM14,nostalgia,social,2,Diveica Socialness Mean,sourced,raw mean converted to a 0-2 bin
 EM15,warmth,social,1,Diveica Socialness Mean,sourced,raw mean converted to a 0-2 bin
-EM16,heaviness,social,0,AI-generated judgment,generated,semantic judgment
+EM16,heaviness,social,1,AI-generated judgment,generated,semantic judgment
 EM17,freeze,social,0,Diveica Socialness Mean,sourced,raw mean converted to a 0-2 bin
-EM18,flood,social,0,AI-generated judgment,generated,semantic judgment
-EM19,sting,social,0,AI-generated judgment,generated,semantic judgment
-EM20,scar,social,0,AI-generated judgment,generated,semantic judgment
+EM18,flood,social,1,AI-generated judgment,generated,semantic judgment
+EM19,sting,social,1,AI-generated judgment,generated,semantic judgment
+EM20,scar,social,1,AI-generated judgment,generated,semantic judgment

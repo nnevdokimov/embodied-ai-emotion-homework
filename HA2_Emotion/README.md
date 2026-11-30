@@ -1,6 +1,6 @@
 # HA2 Emotion semantic network
 
-The graph contains the twenty approved Emotion concepts and five supporting WordNet categories. Original terms, noun senses and definitions match the revised HA0. Team members and roles are listed in the notebook. The team supervised the work and reviewed the final result.
+The graph contains the twenty approved Emotion concepts and five supporting WordNet categories. The terms, noun senses and definitions match HA0. Literal senses such as physical weight and overflowing water serve as sources for the graph's metaphorical relations. Team members and roles are listed in the notebook. The team supervised the work and reviewed the final result.
 
 ## Reproduce
 
@@ -32,7 +32,7 @@ Scores are normalized within each graph. `perturbation.csv` also reports changes
 
 ## Cross-assignment checks
 
-The comparison against HA1 reads the full WordNet depth for the same twenty selected noun senses from data/ha1_depths.csv. Weighted paths recover WordNet steps along the recorded evidence chains. Separate tables report the effect of each removal starting from the added graph and a coverage test adding every immediate WordNet child of flood. The coverage table reports leaf fractions among all reachable nodes and among reachable HA0 concepts. All drawings retain baseline coordinates.
+The comparison uses the full WordNet depths from the original HA1 run in `data/ha1_depths.csv`. Those depths refer to the same HA0 noun senses as this graph. The revised HA1 uses affective senses or contexts for seven of the words. Weighted paths recover WordNet steps along the recorded evidence chains. Separate tables report the effect of each removal starting from the added graph and a coverage test adding every immediate WordNet child of flood. The coverage table reports leaf fractions among all reachable nodes and among reachable HA0 concepts. All drawings retain baseline coordinates.
 
 ## Peer review
 

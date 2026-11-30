@@ -8,14 +8,14 @@ EM06,emotion,0,Aversion does not require body-position or effort feedback.
 EM07,emotion,0,The selected feeling does not require movement or a particular posture.
 EM08,affective state,0,The selected emotional state does not specify movement or bodily effort.
 EM09,specific emotion,0,Urgent movement can accompany panic but is not intrinsic to its emotional definition.
-EM10,interoceptive anchor,0,Visceral discomfort belongs to interoception rather than body-position feedback.
+EM10,intense disgust,0,Intense disgust has no characteristic body-position or muscle-effort requirement.
 EM11,specific emotion,0,A feeling of intense anger does not necessarily involve movement or muscular effort.
 EM12,emotion,0,The emotional sense does not require body-position or effort feedback.
 EM13,specific emotion,0,The selected interpersonal feeling does not require positional or muscular feedback.
 EM14,specific emotion,0,Longing for the past has no characteristic position or effort requirement.
-EM15,thermal sensation anchor,0,Thermal sensation is distinct from body-position and effort feedback.
-EM16,weight / load anchor,2,Experiencing a heavy load characteristically involves muscle-force and effort feedback.
-EM17,movement interruption anchor,1,"The selected noun can mean bodily movement stopping, but also broader interruptions of progress."
-EM18,overflow anchor,0,The water event does not inherently describe body-position or muscular effort.
-EM19,pain anchor,0,Sharp pain is not body-position or muscle-effort feedback.
-EM20,injury trace anchor,0,A healed tissue mark does not itself encode position or effort feedback.
+EM15,affection,0,Affection has no characteristic posture or effort requirement.
+EM16,persistent sadness,0,Persistent sadness has no characteristic muscle-effort or body-position requirement.
+EM17,fear response,1,"Motor arrest relates to movement and can involve posture, which the noun leaves unspecified."
+EM18,emotional intensity,0,A surge of emotion has no characteristic body-position or effort requirement.
+EM19,emotional pain,0,Emotional hurt has no characteristic posture or effort requirement.
+EM20,lasting emotional harm,0,A lasting psychological effect has no characteristic body-position or effort requirement.

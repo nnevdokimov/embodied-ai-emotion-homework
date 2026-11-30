@@ -9,7 +9,7 @@ README.txt: feature schema, sources and reproduction rules.
 Exit_Ticket.txt: modelling question, computational claim and weakening result.
 One member submits the group's four-file package.
 
-The inventory is the instructor's Emotion list. Two spelling corrections were applied: angr -> anger and freeaze -> freeze. No concepts were added or removed. The family includes emotion categories and bodily/physical anchors for emotional expressions, not only taxonomic subclasses of emotion. All selected WordNet senses are nouns. For example, warmth denotes heat sensation and flood denotes rising water; their emotional extensions are considered separately in HW1.
+The inventory is the instructor's Emotion list. Two spelling corrections were applied: angr -> anger and freeaze -> freeze. The family includes emotion categories, bodily responses and physical sources of emotional expressions. All selected WordNet senses are nouns. For example, nausea denotes physical queasiness, warmth denotes a heat sensation and flood denotes rising water. HA2 builds its graph from these HA0 senses. The revised HA1 retains the terms and concept IDs and selects senses and examples in emotional contexts.
 
 SCHEMA AND PROVENANCE
 The CSV preserves the original column order. EM01-EM20 identify the concepts; wordnet_synset and category_parent_synset fix WordNet 3.0 noun offsets. Each definition has at most 20 words and excludes its own term or a morphological variant. category_parent is one direct hypernym. Example sentences use the selected sense.

@@ -6,9 +6,11 @@ Install `requirements.txt` in a Python 3.12 environment, then run all notebook c
 
 ## Inventory and method
 
-HA1 retains all twenty instructor-supplied terms and their HA0 concept IDs. The spellings `angr` and `freeaze` are corrected to `anger` and `freeze`. The [HA1 inventory](data/emotion_inventory.csv) gives nausea, warmth, heaviness, freeze, flood, sting and scar definitions and examples in emotional contexts. Nausea denotes intense disgust. Freeze uses the general noun sense of a pause in a fear context. The notebook lists a contextual category for each term alongside its direct WordNet parent. Some parents are broad, such as `batch` (a large quantity) for flood. The physical images appear in the [source patterns](schema_examples.csv) and [emotional examples](metaphor_examples.csv). The HA2 comparison uses its bundled snapshot of the earlier HA1 inventory with HA0 senses.
+HA1 retains all twenty instructor-supplied terms and their HA0 concept IDs. The spellings `angr` and `freeaze` are corrected to `anger` and `freeze`. The [HA1 inventory](data/emotion_inventory.csv) gives nausea, warmth, heaviness, freeze, flood, sting and scar definitions and examples in emotional contexts. Nausea denotes intense disgust. Freeze uses the general noun sense of a pause in a fear context. The notebook lists a contextual category for each term alongside its direct WordNet parent. Some parents are broad, such as `batch` (a large quantity) for flood. The [source patterns](schema_examples.csv) include the bodily response freeze. The [metaphor examples](metaphor_examples.csv) cover figurative uses. HA2 uses these same senses and matches its depth reference by concept ID and WordNet synset.
 
-The notebook reads the HA1 inventory, adds the proprioception annotation by concept ID and joins the source means by ID and spelling. Both primary axes use sample min–max scaling. Values at 0.5 are listed separately. The notebook compares rank and z-score scaling, tests haptic alternatives for three ambiguous senses, enumerates all possible assignments to the four provisional social scores, removes the entire social channel and tests the original held-out prediction.
+The notebook reads the HA1 inventory, adds the proprioception annotation by concept ID and joins the source means by ID and spelling. Both primary axes use sample min–max scaling. Values at 0.5 are listed separately. The notebook compares rank and z-score scaling, tests haptic alternatives for three ambiguous words, enumerates all possible assignments to the four provisional social scores, removes the entire social channel and tests the original held-out prediction.
+
+The sensitivity analysis also averages normalized shortest WordNet depth and normalized inverse log descendant count. The comparison reports changes in abstractness at equal C and S weights and Spearman rank correlations for both specificity and abstractness.
 
 ## Sources and provenance
 
@@ -18,7 +20,7 @@ The notebook reads the HA1 inventory, adds the proprioception annotation by conc
 - Senses and hypernyms: [WordNet 3.0](https://wordnet.princeton.edu/). `data/wordnet.zip` includes the original noun data, license and citation. Every selected entry has one direct hypernym; selected senses are fixed by noun offsets.
 - Frequency: Robyn Speer, [wordfreq 3.1.1](https://pypi.org/project/wordfreq/3.1.1/), English large list. The bundled subset is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); corpus attribution is in [wordfreq NOTICE](https://github.com/rspeer/wordfreq/blob/master/NOTICE.md). Zipf − 3 gives log10 occurrences per million words. Metadata record the cache hash and extraction settings.
 
-Raw norm means are in `data/source_means.csv`, joined by lowercased exact word. Ratings and frequency describe words across their uses. Definitions, examples and field-level provenance are in the HA1 inventory. The pipeline is deterministic.
+Raw norm means are in `data/source_means.csv`, joined by lowercased exact word. Ratings and frequency describe words across their uses. For example, the haptic rating for warmth can reflect physical heat, so the notebook varies that bin to test how it affects the score for the affection sense. Definitions, examples and field-level provenance are in the HA1 inventory. The pipeline is deterministic.
 
 ## Evidence for proprioception
 

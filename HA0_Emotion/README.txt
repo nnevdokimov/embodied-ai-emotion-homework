@@ -1,5 +1,4 @@
 HA0: EMOTION
-Revised: 2026-11-25
 Language: English
 Team: Nikolay Evdokimov; Aleksandr Mandrov; Ivan Tsarikov; Egor Antonov
 
@@ -7,14 +6,15 @@ FILES AND SCOPE
 HA0_Emotion.csv: 20 concepts; semicolon-delimited CSV, UTF-8 with BOM.
 README.txt: feature schema, sources and reproduction rules.
 Exit_Ticket.txt: modelling question, computational claim and weakening result.
+source_means.csv: published feature means for the twenty words.
 One member submits the group's four-file package.
 
-The inventory is the instructor's Emotion list. Two spelling corrections were applied: angr -> anger and freeaze -> freeze. The family includes emotion categories, bodily responses and physical sources of emotional expressions. All selected WordNet senses are nouns. For example, nausea denotes physical queasiness, warmth denotes a heat sensation and flood denotes rising water. HA2 builds its graph from these HA0 senses. The revised HA1 retains the terms and concept IDs and selects senses and examples in emotional contexts.
+The inventory is the instructor’s twenty-word Emotion list, with two spelling corrections (angr → anger and freeaze → freeze). The selected nouns describe emotions, affective states, bodily responses to emotion or words used in emotional contexts. For example, nausea denotes intense disgust, warmth denotes affection and flood denotes a large amount of emotion. HA1 and HA2 use the same definitions, noun senses and concept IDs.
 
 SCHEMA AND PROVENANCE
 The CSV preserves the original column order. EM01-EM20 identify the concepts; wordnet_synset and category_parent_synset fix WordNet 3.0 noun offsets. Each definition has at most 20 words and excludes its own term or a morphological variant. category_parent is one direct hypernym. Example sentences use the selected sense.
 
-The provenance JSON maps every other field to status (sourced/manual/generated), source_id, source_url, locator and method. Of the 120 feature values, 116 are converted published human ratings and 4 social scores (heaviness, flood, sting, scar) are generated low-confidence estimates because these words are absent from the Socialness Norms. Their source means remain unavailable; no published ratings are imputed. Seventeen definitions are verbatim WordNet definitions; emotion, fear and sting are paraphrased and marked generated. All 20 examples are generated.
+The provenance JSON maps every other field to status (sourced/manual/generated), source_id, source_url, locator and method. Of the 120 feature values, 116 are converted published human ratings and 4 social scores (heaviness, flood, sting, scar) are generated low-confidence estimates because these words are absent from the Socialness Norms. Their source means remain unavailable; no published ratings are imputed. Eleven definitions are quoted from WordNet. Nine are authored definitions informed by WordNet and marked generated. All 20 examples are generated.
 
 FEATURES
 visual: visual experience, Lancaster Visual.mean.
@@ -26,10 +26,10 @@ social: broad social relevance, Socialness Norms Mean; not restricted to direct 
 
 Published Lancaster means (0-5) are converted to 0 for [0,5/3), 1 for [5/3,10/3), and 2 for [10/3,5]. Published socialness means (1-7) are converted to 0 for [1,3), 1 for [3,5), and 2 for [5,7]. A cutoff enters the higher bin; the published decimal values are used without extra rounding. Zero denotes the low interval, not absence. These cutoffs are our explicit scale conversion, not values published by the norm authors.
 
-For the four generated social scores, the rubric is 0 = low/incidental, 1 = context-dependent, 2 = central social relevance. The provisional low bin considers social roles, settings, values and interactions for each literal referent. Word-level associations remain uncertain. These estimates are separate from the norm-based conversion; each rationale is recorded in provenance.
+For the four generated social scores, the rubric is 0 = low/incidental, 1 = context-dependent, 2 = central social relevance. Heaviness, flood, sting and scar receive provisional scores of 1 because their selected uses can occur in interpersonal or private situations. These estimates are separate from the norm-based conversion; each rationale is recorded in provenance.
 
 UNCERTAINTY
-The rows feeling, warmth and freeze carry uncertainty flags. The freeze noun synset covers a general interruption of movement or progress, not a specifically fear-induced response. All norm ratings describe words, not selected senses. Feeling can invoke touch; warmth can invoke affection; freeze can invoke cold. The ratings must not be presented as sense-specific measurements. This small, instructor-selected inventory is not a representative sample of emotions.
+Uncertainty flags cover eight rows. Feeling, nausea, warmth, heaviness, freeze, sting and scar can evoke other uses of the same word in the published norms. Flood and scar use broad WordNet senses in specifically emotional contexts. Freeze uses the general movement-pause noun in a context of fear. The ratings characterize whole words, and uncertainty notes identify where other uses may contribute. This instructor-selected sample is small.
 
 EXIT TICKET
 Question: Does adding interoceptive strength improve prediction of independent socialness ratings for held-out Emotion concepts compared with visual, auditory, tactile and motor features alone?
@@ -42,7 +42,7 @@ REPRODUCIBILITY
 2. Match lowercased Word to term exactly. Do not replace missing words with synonyms or inflections.
 3. Apply the stated bins to five Lancaster columns and the 16 available socialness means. Retain the four explicitly generated social scores and their rationales.
 4. Retrieve each WordNet noun record by offset; verify the stored direct hypernym. Preserve the fixed paraphrases, examples and selected senses from the CSV.
-5. Check 20 unique terms and senses, six scores in {0,1,2}, definitions of at most 20 words, one parent, provenance for every field and the three sense-uncertainty notes.
+5. Check 20 unique terms and senses, six scores in {0,1,2}, definitions of at most 20 words, one parent, provenance for every field and the uncertainty notes.
 No random computation is used. Fixed generated text and annotations are stored in the CSV; a new model run is not needed to reproduce this submission. The source hashes, 116 sourced feature values and all parent links were checked during preparation.
 
 SOURCES
@@ -62,7 +62,7 @@ The article is CC BY 4.0; data are from the first author's public repository. Si
 WN30: Princeton University (2006), WordNet 3.0; Fellbaum (ed., 1998), WordNet: An Electronic Lexical Database.
 Data: https://wordnetcode.princeton.edu/3.0/WNdb-3.0.tar.gz
 data.noun SHA256: 489f145e0f68877c0be5bd0eb4117adaaac52f38f6204eb8d85dbe2158b614cc
-Modifications: selecting noun senses and parents, paraphrasing three definitions, and adding examples and metadata. WordNet's required license follows.
+Modifications: selecting noun senses and parents, writing nine definitions, and adding examples and metadata. WordNet's required license follows.
 
 FULL WORDNET 3.0 LICENSE
 WordNet Release 3.0

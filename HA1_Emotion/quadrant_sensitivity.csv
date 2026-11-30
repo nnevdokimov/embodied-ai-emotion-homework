@@ -7,5 +7,6 @@ C_without_proprioception,10,4,3,3.0,0.0
 S_depth_max,11,4,3,2.0,0.0
 S_descendants,6,9,1,4.0,0.0
 S_log_descendants,6,6,4,4.0,0.0
+S_combined,6,6,4,4.0,0.0
 S_rank,6,4,6,2.0,2.0
 C_frequency_adjusted,8,4,2,4.0,2.0

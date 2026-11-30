@@ -2,7 +2,7 @@ This analysis provides rung 2 evidence for a narrowly defined prediction task. W
 
 Grounding averages seven feature bins, and specificity counts the shortest WordNet path to the root. We scale both axes using min–max normalization. Eleven words lie on at least one midpoint. Four occupy the high–high quadrant and the low–low quadrant is empty. Rank scaling on grounding alone moves one word into the low–low quadrant. The midpoint cases show how strongly the apparent coverage depends on the scale.
 
-Warmth denotes affection, and its strong touch rating can reflect the thermal use of the word. Weight changes can reverse its abstractness rank relative to emotion. We varied the tactile rating for ambiguous words and compared rankings after standardization. The standardized axis is unbounded, and the rank correlation with baseline abstractness is 0.806.
+Warmth denotes affection, and its strong touch rating can reflect the thermal use of the word. Weight changes can reverse its abstractness rank relative to emotion. Standardizing grounding gave an abstractness rank correlation of 0.806. Combined specificity correlated 0.947 with depth alone. At equal weights, this changed abstractness scores by up to 0.125.
 
 The Spearman correlation between grounding and word frequency was 0.385, below the lecture threshold of 0.4. Frequency adjustment changed abstractness by up to 0.145 under min–max scaling.
 

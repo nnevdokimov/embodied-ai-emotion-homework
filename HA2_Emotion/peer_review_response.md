@@ -1,6 +1,6 @@
 # Response to peer review
 
-The [received review](HA2_Emotion_Peer_Review.pdf) examined [a6e39ac](https://github.com/nnevdokimov/embodied-ai-emotion-homework/tree/a6e39acc28a10dabbe310e5567b94f9058d1a40c/HA2_Emotion) and accepted the numerical results with minor revisions. Both review PDFs are preserved unchanged.
+The [received review](HA2_Emotion_Peer_Review.pdf) examined [a6e39ac](https://github.com/nnevdokimov/embodied-ai-emotion-homework/tree/a6e39acc28a10dabbe310e5567b94f9058d1a40c/HA2_Emotion) and accepted the numerical results with minor revisions. Both review PDFs document the historical submissions they reviewed. The table records the response to that review before the inventory was harmonized.
 
 | Comment | Response |
 | --- | --- |
@@ -15,3 +15,7 @@ The [received review](HA2_Emotion_Peer_Review.pdf) examined [a6e39ac](https://gi
 The baseline retains 25 nodes and the same three additions and removals. Compact-depth and hop-weighted comparisons remain separate. Independent multiple inheritance and expansion of several leaves across branches are useful follow-up experiments; the present experiment tests an ancestor shortcut. The hierarchical fallback follows the instructor notebook. A full transitive dependency lock would be appropriate if identical bytes across environments become a requirement.
 
 Our [outgoing review](HA2_Peer_Review_Team_10_Detailed.pdf) covers the Space and Movement submission at e501db9.
+
+## Current inventory revision
+
+HA0, HA1 and HA2 now use the same emotional senses. The updated graph restores attribute → scar in the first perturbation and preserves the panic shortcut and association checks. The revision separates the literal metaphor sources from the taxonomy and changes the coverage example from flood to rage. Current metrics and reproduced figures are in the updated notebook and results tables.

@@ -18,11 +18,11 @@ baseline → added,heaviness,connected,0.8333333333333334,0.8333333333333334,0.0
 baseline → added,freeze,connected,0.5,0.5,0.0,1.0,1.0,0.0,0.0,0.0,False,Maximum descendant count changed.
 baseline → added,flood,connected,0.3333333333333333,0.3333333333333333,0.0,1.0,1.0,0.0,0.0,0.0,False,Maximum descendant count changed.
 baseline → added,sting,connected,0.6666666666666666,0.6666666666666666,0.0,1.0,1.0,0.0,0.0,0.0,False,Maximum descendant count changed.
-baseline → added,scar,newly reachable,NA,0.5,NA,NA,1.0,NA,NA,NA,False,Restoring attribute → scar creates a root path.
+baseline → added,scar,newly reachable,NA,0.5,NA,NA,1.0,NA,NA,NA,False,Adding the authored psychological_feature → scar edge creates a root path for emotional harm.
 baseline → added,entity,connected,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.012844966353444454,False,Reachable descendant count changed. Maximum descendant count changed.
 baseline → added,abstraction,connected,0.16666666666666666,0.16666666666666666,0.0,0.013391722321498989,0.01268206564691765,-0.0007096566745813382,0.0,-0.013391722321498989,False,Reachable descendant count changed. Maximum descendant count changed.
-baseline → added,attribute,connected,0.3333333333333333,0.3333333333333333,0.0,0.1085068109919256,0.10205552647731819,-0.006451284514607414,0.0,-0.017985351064267685,False,Reachable descendant count changed. Maximum descendant count changed.
-baseline → added,psychological_feature,connected,0.3333333333333333,0.3333333333333333,0.0,0.5637914160289369,0.5693234419266069,0.00553202589766999,0.0,0.0,False,Maximum descendant count changed.
+baseline → added,attribute,connected,0.3333333333333333,0.3333333333333333,0.0,0.1085068109919256,0.11981278613870594,0.011305975146780334,0.0,0.0,False,Maximum descendant count changed.
+baseline → added,psychological_feature,connected,0.3333333333333333,0.3333333333333333,0.0,0.5637914160289369,0.5,-0.0637914160289369,0.0,-0.07021389920565912,False,Reachable descendant count changed. Maximum descendant count changed.
 baseline → added,symptom,connected,0.5,0.5,0.0,0.7818957080144684,0.7846617209633034,0.0027660129488350504,0.0,0.0,False,Maximum descendant count changed.
 added → removed,emotion,disconnected,0.6666666666666666,NA,NA,0.31739380551401464,NA,NA,NA,NA,False,Removing feeling → emotion disconnects this branch.
 added → removed,feeling,connected,0.5,0.6,0.09999999999999998,0.1386468838532139,0.29816126948559896,0.15951438563238507,0.0,0.2601210103146554,True,Reachable descendant count changed. Maximum depth changed. Maximum descendant count changed.
@@ -46,8 +46,8 @@ added → removed,sting,connected,0.6666666666666666,0.8,0.13333333333333341,1.0
 added → removed,scar,connected,0.5,0.6,0.09999999999999998,1.0,1.0,0.0,0.0,0.0,False,Maximum depth changed. Maximum descendant count changed.
 added → removed,entity,connected,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.14042779841131825,False,Reachable descendant count changed. Maximum depth changed. Maximum descendant count changed.
 added → removed,abstraction,connected,0.16666666666666666,0.2,0.033333333333333354,0.01268206564691765,0.023277351097870325,0.010595285450952674,0.0,0.14789039277987237,False,Reachable descendant count changed. Maximum depth changed. Maximum descendant count changed.
-added → removed,attribute,connected,0.3333333333333333,0.4,0.06666666666666671,0.10205552647731819,0.20751874963942185,0.10546322316210366,0.0,0.21810429198553138,True,Reachable descendant count changed. Maximum depth changed. Maximum descendant count changed.
-added → removed,psychological_feature,connected,0.3333333333333333,0.4,0.06666666666666671,0.5693234419266069,0.5,-0.06932344192660689,0.0,0.0,False,Maximum depth changed. Maximum descendant count changed.
+added → removed,attribute,connected,0.3333333333333333,0.4,0.06666666666666671,0.11981278613870594,0.25,0.13018721386129406,0.0,0.2371803130514798,True,Reachable descendant count changed. Maximum depth changed. Maximum descendant count changed.
+added → removed,psychological_feature,connected,0.3333333333333333,0.4,0.06666666666666671,0.5,0.41951797627815945,-0.08048202372184055,0.0,0.0,False,Maximum depth changed. Maximum descendant count changed.
 added → removed,symptom,connected,0.5,0.6,0.09999999999999998,0.7846617209633034,0.75,-0.034661720963303444,0.0,0.0,False,Maximum depth changed. Maximum descendant count changed.
 baseline → removed,emotion,disconnected,0.6666666666666666,NA,NA,0.3086257519131893,NA,NA,NA,NA,False,Removing feeling → emotion disconnects this branch.
 baseline → removed,feeling,connected,0.5,0.6,0.09999999999999998,0.1275828320578738,0.29816126948559896,0.17057843742772516,0.0,0.2601210103146554,True,Reachable descendant count changed. Maximum depth changed. Maximum descendant count changed.
@@ -68,9 +68,9 @@ baseline → removed,heaviness,connected,0.8333333333333334,1.0,0.16666666666666
 baseline → removed,freeze,connected,0.5,0.6,0.09999999999999998,1.0,1.0,0.0,0.0,0.0,False,Maximum depth changed. Maximum descendant count changed.
 baseline → removed,flood,connected,0.3333333333333333,0.4,0.06666666666666671,1.0,1.0,0.0,0.0,0.0,False,Maximum depth changed. Maximum descendant count changed.
 baseline → removed,sting,connected,0.6666666666666666,0.8,0.13333333333333341,1.0,1.0,0.0,0.0,0.0,True,Maximum depth changed. Maximum descendant count changed.
-baseline → removed,scar,newly reachable,NA,0.6,NA,NA,1.0,NA,NA,NA,False,Restoring attribute → scar creates a root path.
+baseline → removed,scar,newly reachable,NA,0.6,NA,NA,1.0,NA,NA,NA,False,Adding the authored psychological_feature → scar edge creates a root path for emotional harm.
 baseline → removed,entity,connected,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1275828320578738,False,Reachable descendant count changed. Maximum depth changed. Maximum descendant count changed.
 baseline → removed,abstraction,connected,0.16666666666666666,0.2,0.033333333333333354,0.013391722321498989,0.023277351097870325,0.009885628776371336,0.0,0.13449867045837338,False,Reachable descendant count changed. Maximum depth changed. Maximum descendant count changed.
-baseline → removed,attribute,connected,0.3333333333333333,0.4,0.06666666666666671,0.1085068109919256,0.20751874963942185,0.09901193864749624,0.0,0.2001189409212637,False,Reachable descendant count changed. Maximum depth changed. Maximum descendant count changed.
-baseline → removed,psychological_feature,connected,0.3333333333333333,0.4,0.06666666666666671,0.5637914160289369,0.5,-0.0637914160289369,0.0,0.0,False,Maximum depth changed. Maximum descendant count changed.
+baseline → removed,attribute,connected,0.3333333333333333,0.4,0.06666666666666671,0.1085068109919256,0.25,0.1414931890080744,0.0,0.2371803130514798,True,Reachable descendant count changed. Maximum depth changed. Maximum descendant count changed.
+baseline → removed,psychological_feature,connected,0.3333333333333333,0.4,0.06666666666666671,0.5637914160289369,0.41951797627815945,-0.14427343975077744,0.0,-0.07021389920565912,True,Reachable descendant count changed. Maximum depth changed. Maximum descendant count changed.
 baseline → removed,symptom,connected,0.5,0.6,0.09999999999999998,0.7818957080144684,0.75,-0.031895708014468394,0.0,0.0,False,Maximum depth changed. Maximum descendant count changed.

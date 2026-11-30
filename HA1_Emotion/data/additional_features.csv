@@ -15,7 +15,7 @@ EM13,specific emotion,0,The selected interpersonal feeling does not require posi
 EM14,specific emotion,0,Longing for the past has no characteristic position or effort requirement.
 EM15,affection,0,Affection has no characteristic posture or effort requirement.
 EM16,persistent sadness,0,Persistent sadness has no characteristic muscle-effort or body-position requirement.
-EM17,fear response,1,"Motor arrest relates to movement and can involve posture, which the noun leaves unspecified."
+EM17,fear response,1,Stopping movement in fear can involve awareness of posture or muscular tension; this is context-dependent.
 EM18,emotional intensity,0,A surge of emotion has no characteristic body-position or effort requirement.
 EM19,emotional pain,0,Emotional hurt has no characteristic posture or effort requirement.
-EM20,lasting emotional harm,0,A lasting psychological effect has no characteristic body-position or effort requirement.
+EM20,lasting emotional harm,0,"In this emotional sense, lasting hurt does not characteristically involve sensing posture, limb position or muscular effort."

@@ -18,9 +18,9 @@ heaviness,True,sadness,1,1,5.0,5.0,0,1.0,1.0,1.0,1,0,1,5,15
 freeze,True,psychological_feature,1,1,3.0,3.0,0,0.6,0.6,1.0,1,0,3,5,15
 flood,True,abstraction,1,1,2.0,2.0,0,0.4,0.4,1.0,1,0,1,5,15
 sting,True,symptom,1,1,4.0,4.0,0,0.8,0.8,1.0,1,0,1,5,15
-scar,True,attribute,1,1,3.0,3.0,0,0.6,0.6,1.0,1,0,1,5,15
+scar,True,psychological_feature,1,1,3.0,3.0,0,0.6,0.6,1.0,1,0,1,5,15
 entity,True,,0,1,0.0,0.0,15,0.0,0.0,0.0,0,1,1,5,15
 abstraction,True,entity,1,1,1.0,1.0,14,0.2,0.2,0.023277351097870325,1,3,4,5,15
-attribute,True,abstraction,1,1,2.0,2.0,8,0.4,0.4,0.20751874963942185,1,2,3,5,15
-psychological_feature,True,abstraction,1,1,2.0,2.0,3,0.4,0.4,0.5,1,2,3,5,15
+attribute,True,abstraction,1,1,2.0,2.0,7,0.4,0.4,0.25,1,1,2,5,15
+psychological_feature,True,abstraction,1,1,2.0,2.0,4,0.4,0.4,0.41951797627815945,1,3,4,5,15
 symptom,True,psychological_feature,1,1,3.0,3.0,1,0.6,0.6,0.75,1,1,2,5,15

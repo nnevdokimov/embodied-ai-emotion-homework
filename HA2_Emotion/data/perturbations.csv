@@ -1,5 +1,5 @@
 source,target,type,provenance,annotation_origin,source_id,source_url,motivating_literature_url,evidence,wordnet_hops,justification,operation
-attribute,scar,is_a,wordnet,sourced,WordNet 3.0,https://wordnet.princeton.edu/,,00024264 > 04723816 > 04673965 > 04692157 > 04693900,4,Verified ancestor path; an edge represents category inclusion.,add
+psychological_feature,scar,is_a,seed,generated,Authored category; Cambridge psychological meaning,https://dictionary.cambridge.org/dictionary/english/scar,,An emotional scar is a lasting psychological effect of distress; it is categorized here as a psychological feature.,,Authored category membership for the selected emotional meaning; not a WordNet hypernym relation.,add
 emotion,panic,is_a,wordnet,sourced,WordNet 3.0,https://wordnet.princeton.edu/,,07480068 > 07519253 > 07520612,2,Verified ancestor path; an edge represents category inclusion.,add
 anxiety,freeze,associated_with,seed,generated,Authored example,,,Anxiety accompanied a brief freeze in her movements before she walked onstage.,,This authored association uses the general movement-pause noun in a fear context. Only category links enter specificity.,add
 fear,panic,is_a,wordnet,sourced,WordNet 3.0,https://wordnet.princeton.edu/,,07519253 > 07520612,1,Verified ancestor path; an edge represents category inclusion.,remove

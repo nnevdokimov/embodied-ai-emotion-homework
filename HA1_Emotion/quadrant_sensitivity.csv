@@ -1,12 +1,12 @@
-Alternative,boundary,high C / high S,high C / low S,low C / high S,low C / low S
-baseline,11,4,3,2.0,0.0
-C_rank,8,4,3,4.0,1.0
-C_sum,11,4,3,2.0,0.0
-C_max,8,8,4,0.0,0.0
-C_without_proprioception,10,4,3,3.0,0.0
-S_depth_max,11,4,3,2.0,0.0
-S_descendants,6,9,1,4.0,0.0
-S_log_descendants,6,6,4,4.0,0.0
-S_combined,6,6,4,4.0,0.0
-S_rank,6,4,6,2.0,2.0
-C_frequency_adjusted,8,4,2,4.0,2.0
+Alternative,boundary,high C / high S,high C / low S,low C / high S,missing,low C / low S
+baseline,10,4,3,2.0,1,0.0
+C_rank,7,4,3,4.0,1,1.0
+C_sum,10,4,3,2.0,1,0.0
+C_max,7,8,4,0.0,1,0.0
+C_without_proprioception,9,4,3,3.0,1,0.0
+S_depth_max,10,4,3,2.0,1,0.0
+S_descendants,5,9,1,4.0,1,0.0
+S_log_descendants,5,6,4,4.0,1,0.0
+S_combined,5,6,4,4.0,1,0.0
+S_rank,5,4,6,2.0,1,2.0
+C_frequency_adjusted,7,4,2,4.0,1,2.0

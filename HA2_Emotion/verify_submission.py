@@ -19,7 +19,8 @@ def read(path):
 
 node_records = read(BASE / 'data/concepts.csv')
 ids = {n['id'] for n in node_records}
-offsets = {n['id']: n['wordnet_synset'].split('-')[1] for n in node_records}
+offsets = {n['id']: n['wordnet_synset'].split('-')[1] for n in node_records if n['wordnet_synset']}
+assert ids - set(offsets) == {'scar'}
 context_sources = {r['id']: r for r in read(BASE / 'data/metaphor_sources.csv')}
 assert not ids & context_sources.keys()
 assert set(context_sources) == {'heaviness_literal', 'flood_literal'}
@@ -71,12 +72,16 @@ for stage, path in variants.items():
         assert row['target'] in ids
         assert row['source'] in (context_sources if row['type'] == 'metaphorical_source_for' else ids)
         assert row['provenance'] and row['evidence']
-        assert row['annotation_origin'] == ('sourced' if row['type'] == 'is_a' else 'generated')
+        assert row['annotation_origin'] == ('sourced' if row['provenance'] == 'wordnet' else 'generated')
         if row['type'] == 'is_a':
-            path = row['evidence'].split(' > ')
-            assert path[0] == offsets[row['source']] and path[-1] == offsets[row['target']]
-            assert len(path) - 1 == int(row['wordnet_hops'])
-            assert all(parent in direct_parents[child] for parent, child in zip(path, path[1:]))
+            if row['provenance'] == 'wordnet':
+                path = row['evidence'].split(' > ')
+                assert path[0] == offsets[row['source']] and path[-1] == offsets[row['target']]
+                assert len(path) - 1 == int(row['wordnet_hops'])
+                assert all(parent in direct_parents[child] for parent, child in zip(path, path[1:]))
+            else:
+                assert (row['source'], row['target'], row['provenance']) == ('psychological_feature', 'scar', 'seed')
+                assert row['wordnet_hops'] == '' and row['evidence']
             parents[row['target']].append(row['source'])
             children[row['source']].append(row['target'])
 
@@ -155,7 +160,7 @@ assert metrics['baseline']['nausea']['depth_min'] == metrics['baseline']['disgus
 assert metrics['baseline']['heaviness']['depth_min'] == metrics['baseline']['sadness']['depth_min'] + 1
 assert metrics['baseline']['warmth']['depth_min'] == metrics['baseline']['emotion']['depth_min'] + 1
 assert metrics['baseline']['scar']['S_depth'] is None
-assert metrics['added']['scar']['depth_min'] == metrics['added']['attribute']['depth_min'] + 1
+assert metrics['added']['scar']['depth_min'] == metrics['added']['psychological_feature']['depth_min'] + 1
 assert metrics['added']['panic']['depth_min'] == 5 and metrics['added']['panic']['depth_max'] == 6
 assert math.isclose(metrics['removed']['mood']['S_depth']-metrics['added']['mood']['S_depth'], 2/15)
 assert metrics['removed']['mood']['depth_min'] == metrics['added']['mood']['depth_min']
@@ -171,7 +176,7 @@ print('Verified: 25 taxonomy nodes, 2 context sources, 3 additions/3 removals, 7
 
 
 # Regression cases: exact edits, fixed-root coverage, and association invariance.
-assert adds == {('attribute', 'scar', 'is_a'), ('emotion', 'panic', 'is_a'), ('anxiety', 'freeze', 'associated_with')}
+assert adds == {('psychological_feature', 'scar', 'is_a'), ('emotion', 'panic', 'is_a'), ('anxiety', 'freeze', 'associated_with')}
 assert removes == {('fear', 'panic', 'is_a'), ('feeling', 'emotion', 'is_a'), ('emotion', 'panic', 'is_a')}
 assert {n for n, m in metrics['removed'].items() if m['S_depth'] is None} == {'emotion', 'fear', 'anger', 'joy', 'panic', 'rage', 'anxiety', 'resentment', 'warmth'}
 association_only = edge_sets['baseline'] | {e for e in adds if e[2] != 'is_a'}
@@ -190,13 +195,15 @@ assert set(depth_comparison) == set(reference)
 for row in node_records:
     if row['id'] in ha0:
         term = row['id']
-        for field in ['concept_id', 'wordnet_synset', 'definition', 'uncertain', 'uncertainty_note']:
+        for field in ['concept_id', 'wordnet_synset', 'wordnet_mapping', 'definition', 'example_sentence', 'uncertain', 'uncertainty_note']:
             assert row[field] == ha0[term][field] == exported[term][field]
         for field in ['concept_id', 'wordnet_synset']:
             assert row[field] == reference[term][field] == depth_comparison[term][field]
-        same(depth_comparison[term]['S_raw'], float(reference[term]['S_raw']))
+        value = None if reference[term]['S_raw'] == 'NA' else float(reference[term]['S_raw'])
+        same(depth_comparison[term]['S_raw'], value)
         if metrics['baseline'][term]['S_depth'] is not None:
-            same(depth_comparison[term]['WordNet_steps'], float(reference[term]['S_raw']))
+            assert value is not None
+            same(depth_comparison[term]['WordNet_steps'], value)
 
 for snapshot in (
     BASE.parent / 'HA0_Emotion/HA0_Emotion.csv',
@@ -211,6 +218,38 @@ if ha1_results.exists():
     for term, row in reference.items():
         for field in ('concept_id', 'wordnet_synset', 'S_raw', 'S_norm'):
             assert row[field] == actual[term][field], (term, field)
+
+# Definitions and score rationales must remain distinct and synchronized.
+assert ha0['scar']['wordnet_synset'] == '' and ha0['scar']['wordnet_mapping'] == 'unavailable'
+assert ha0['scar']['category_parent'] == 'psychological_feature'
+assert '04693900' not in ha0['scar']['provenance'] and '04692157' not in ha0['scar']['provenance']
+assert reference['scar']['S_raw'] == reference['scar']['S_norm'] == 'NA'
+ha1_dir = BASE.parent / 'HA1_Emotion'
+if ha1_dir.exists():
+    fields = ('concept_id', 'definition', 'example_sentence', 'wordnet_synset', 'wordnet_mapping',
+              'category_parent', 'category_parent_synset', 'uncertain', 'uncertainty_note')
+    for path in ha1_dir.glob('*.csv'):
+        for row in read(path):
+            term = row.get('term')
+            if term in ha0:
+                for field in fields:
+                    if field in row:
+                        assert row[field] == ha0[term][field], (path.name, term, field)
+    review = {r['term']: r for r in read(ha1_dir / 'proprioception_review.csv')}
+    extra = {r['concept_id']: r for r in read(ha1_dir / 'data/additional_features.csv')}
+    assert set(review) == set(ha0)
+    for term, row in review.items():
+        source = extra[row['concept_id']]
+        assert actual[term]['provenance'] == ha0[term]['provenance']
+        assert row['rationale'] == source['proprioception_rationale'] == actual[term]['proprioception_rationale']
+        assert int(row['proprioceptive']) == int(source['proprioceptive'])
+    for field in ('S_raw', 'S_norm', 'depth_min', 'depth_max', 'descendants', 'A_0.2', 'A_0.5', 'A_0.8'):
+        assert actual['scar'][field] == 'NA', field
+    assert actual['scar']['root_path'] == '' and actual['scar']['quadrant'] == 'missing'
+    for row in read(ha1_dir / 'metaphor_examples.csv'):
+        assert row['Written example'] == ha0[row['Term']]['example_sentence']
+    assert len((ha1_dir / 'interpretation.md').read_text().split()) == 300
+    print('Synchronized: inventory meanings, examples, WordNet mappings and proprioception rationales; emotional scar has no HA1 S.')
 
 coverage_by_scope = {r['scope']: r for r in read(results_dir / 'coverage_summary.csv')}
 assert set(coverage_by_scope) == {'all reachable nodes', 'reachable HA0 concepts'}

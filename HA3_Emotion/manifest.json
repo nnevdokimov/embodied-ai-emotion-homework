@@ -1,0 +1,85 @@
+{
+  "files": {
+    "HA3_schema_graph.ipynb": {
+      "mode": "notebook_source",
+      "sha256": "aa5f88161f5d131a09be30f418582d455569cbff461d88fd7cbb442a2f5423e4"
+    },
+    "README.md": {
+      "mode": "bytes",
+      "sha256": "b75dc2bf62eb859c2142f484b64c7889df5f7ea7425d23234dcb06cd4fc17a1a"
+    },
+    "annotation_guide.md": {
+      "mode": "bytes",
+      "sha256": "8c0e130e71e9ad810c4f2eb69a1174e34bb1aaf485f9e9fbd0d558e130b2e738"
+    },
+    "annotations.csv": {
+      "mode": "bytes",
+      "sha256": "20548466cdec68dd22b073363624287ca3e3c3081d7c3768cd189a8b59897f93"
+    },
+    "data/expressions.csv": {
+      "mode": "bytes",
+      "sha256": "f66e2e85555e0db26d09651923329a613fb73b02eead6c53910eeba70dc8db95"
+    },
+    "data/ha2_concepts.csv": {
+      "mode": "bytes",
+      "sha256": "dbcdfe732b986c953892c9894acad5fad3d0baaf61cc8750689c8a70592d580a"
+    },
+    "data/ha2_edges.csv": {
+      "mode": "bytes",
+      "sha256": "309e92f62158e91e546753dd9ccfccbdc354f55b939fe4951024fd2b77a96819"
+    },
+    "data/ha2_metaphor_sources.csv": {
+      "mode": "bytes",
+      "sha256": "ca391e4043d1be6e59b2269f231e3b8298e5d19a2aeb763c7c092d977c752f58"
+    },
+    "data/schemas.csv": {
+      "mode": "bytes",
+      "sha256": "3c69fdaf0e1de2a04ec76e4721f67234efc8f898cba54d58940c7d564a21c111"
+    },
+    "edges.csv": {
+      "mode": "bytes",
+      "sha256": "9bcb99969cd697093112129b993a84b5af49a8ae61cf96347cf9a917ea6ee7d9"
+    },
+    "interpretation.md": {
+      "mode": "bytes",
+      "sha256": "5a7ea7eae7c23c390db9d267b4e517ebe1c56df800a13844b54a950fbce64b40"
+    },
+    "network.png": {
+      "mode": "bytes",
+      "sha256": "e7bd5598136d8dda43f08d352bbb2f8925f92f9f103bad5ffc05407e447a9183"
+    },
+    "nodes.csv": {
+      "mode": "bytes",
+      "sha256": "48e01730565f92c3a01ed2bdedd8590d5cd1600e2f23848be0fec238346f86b4"
+    },
+    "requirements.txt": {
+      "mode": "bytes",
+      "sha256": "4d03256c1f59e12d14525d2645de67901e455e29d2664265987a6be62d6e990e"
+    },
+    "results/rule_audit.png": {
+      "mode": "bytes",
+      "sha256": "612035a5440b6a6d120757bc425a705923580b2cf0ad39c760e6d17b956fb0a4"
+    },
+    "results/rule_baseline_audit.csv": {
+      "mode": "bytes",
+      "sha256": "ee75ba2d07d1e2c8120428b7fc0672cbaeb6231f500f3c03ba4f4628e54a1bc8"
+    },
+    "results/rule_metrics.csv": {
+      "mode": "bytes",
+      "sha256": "18d2fd8af5f07701bfa082454167ee49359f8b188aee091c02a6f11d3c3c7e8d"
+    },
+    "results/schema_summary.csv": {
+      "mode": "bytes",
+      "sha256": "3a977a2e74a5490646c8527c046c03f8d2413a7dafac3b9b129411be1db82a4b"
+    },
+    "rule_baseline.py": {
+      "mode": "bytes",
+      "sha256": "dbb1d105d91fae0985169b9203864cda93c9d27ade776d2e06d857a1e0ebbc1d"
+    },
+    "verify_submission.py": {
+      "mode": "bytes",
+      "sha256": "3a76eeca21cbb68f1d24f0e11f36f778786d40f82660a3f1494e2648077db381"
+    }
+  },
+  "format": 1
+}

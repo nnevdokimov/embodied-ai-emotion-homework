@@ -1,0 +1,14 @@
+metric,value,rate
+total_expressions,20,1.0
+primary_exact_match,11,0.55
+exact_full_set_match,5,0.25
+any_schema_overlap,14,0.7
+primary_errors_total,9,0.45
+expressions_with_sentence_bleed_cues,2,0.1
+category_success_partial_coactivation,6,0.3
+category_success,5,0.25
+category_false_positive_keyword,3,0.15
+category_primary_secondary_swap,2,0.1
+category_missed_implicit_schema,2,0.1
+category_outside_repertoire_miss,1,0.05
+category_false_positive_literal_cue,1,0.05

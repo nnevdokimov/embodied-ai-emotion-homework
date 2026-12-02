@@ -11,6 +11,7 @@ This submission extends the **HA2 Emotion semantic network** (25 taxonomy concep
 - **`interpretation.md`** — 300-word analysis of which annotations would change if the context changed.
 - **`rule_baseline.py`** and **`results/rule_baseline_audit.csv`** — Lexical baseline with 55% primary accuracy and 25% exact label-set accuracy. The audit joins the nine individual error analyses from `data/manual_error_analysis.csv`.
 - **`HA3_schema_graph.ipynb`** — Reproducible notebook generating all CSVs and figures (`network.png`, `results/rule_audit.png`).
+- **`network.png`** — Concept-level projection with `Expression` and `Frame` nodes omitted. Dashed links project expression-level `co_activates_with` relations onto target concepts; the complete graph is in `nodes.csv` and `edges.csv`.
 - **`verify_submission.py`** and **`manifest.json`** — Independent checks of annotation spans, audit coverage, graph structure, and file integrity.
 
 ## Reproduce

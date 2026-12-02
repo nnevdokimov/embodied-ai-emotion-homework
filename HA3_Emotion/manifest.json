@@ -2,11 +2,11 @@
   "files": {
     "HA3_schema_graph.ipynb": {
       "mode": "notebook_source",
-      "sha256": "7e7e4a73f1984c7d6d406fa5a2fa1171a627d053533a13bdc8bd548202c32c44"
+      "sha256": "fe9270fd29de71be185f4512bb5001146d1a674bebb066d8805483f812b10f2d"
     },
     "README.md": {
       "mode": "bytes",
-      "sha256": "4ea3e8d68d9daace053c7397d489814a3762fff0c2941597df1dd4844635e3d7"
+      "sha256": "57792e7aa7a271db1d9005a3099da88d9610c31aa9a46ce86d5ac8d8ac7e27e8"
     },
     "annotation_guide.md": {
       "mode": "bytes",
@@ -58,7 +58,7 @@
     },
     "network.png": {
       "mode": "figure_inputs",
-      "sha256": "46b5509437e510a4f2c97f15c7104ef489b055ab41f7acdcdf345b2ea710130a"
+      "sha256": "95bcd3cd1fc3189eb05ef02ffe4d60b13ab9c81545ec0c7eac38b14530b4b98d"
     },
     "nodes.csv": {
       "mode": "bytes",
@@ -70,7 +70,7 @@
     },
     "results/rule_audit.png": {
       "mode": "figure_inputs",
-      "sha256": "a6ee360ffb30fc3d30e17884d3b3bd7dab98349291c2e95bd9e6c7d128ba1a09"
+      "sha256": "6cd68c39cb8f2f635c945a7fb6419d1fed1517f74b768264884134c3bb327321"
     },
     "results/rule_baseline_audit.csv": {
       "mode": "bytes",

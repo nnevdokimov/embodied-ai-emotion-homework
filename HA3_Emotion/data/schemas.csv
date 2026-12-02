@@ -1,0 +1,9 @@
+id,label,repertoire_status,slots,one_line_definition,literal_example,abstract_example
+SCHEMA_CONTAINER,CONTAINER,canonical,"interior, boundary, exterior, crossing","A bounded region with an interior, boundary, and exterior that can enclose or be crossed.","in the drawer","filled him with disgust"
+SCHEMA_PATH,PATH,canonical,"source, route, goal, direction, obstacle, landmark","A directed trajectory from a source along a route toward a goal, optionally with obstacles.","walked to the lab","back along a path of nostalgia"
+SCHEMA_FORCE,FORCE,canonical,"source, target, direction, magnitude, resistance","A physical interaction involving push, pull, weight, impact, blockage, or counterforce.","the door resisted","carried a heaviness"
+SCHEMA_BALANCE,BALANCE,canonical,"counterweights, fulcrum, equilibrium","A symmetrical equilibrium maintained or tipped by competing weights or forces.","the scale tipped","keep his rage in balance"
+SCHEMA_UP_DOWN,UP-DOWN,canonical,"vertical position, scale, upward/downward direction","Vertical spatial orientation used to structure quantity, intensity, or affective valence.","the balloon rose","spirits soared with joy"
+SCHEMA_LINK,LINK,canonical,"endpoints, connection, strength, separation","A physical bond or tie connecting two entities that can hold, tighten, or be severed.","the chain broke","drove a wedge of resentment between"
+SCHEMA_PART_WHOLE,PART-WHOLE,canonical,"part, whole, inclusion, configuration","A compositional relation in which constituent parts belong to and configure a larger whole.","the wheel fell off","remained part of her memory"
+SCHEMA_TEMPERATURE,TEMPERATURE,outside_repertoire,"heat source, thermal level, bodily sensation","A thermal bodily pattern (warmth vs. coldness) outside the seven-schema repertoire, recorded as a domain finding rather than force-fitted.","warmth of a fire","warmth toward the friends"

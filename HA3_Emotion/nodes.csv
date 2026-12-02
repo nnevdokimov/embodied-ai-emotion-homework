@@ -1,70 +1,70 @@
-id,node_type,label,concept_id,origin,repertoire_status,definition,wordnet_synset
-emotion,Concept,emotion,EM01,HA0 Emotion inventory,,"A strong affective response to an event or situation, with a characteristic subjective experience.",wn30-07480068-n
-feeling,Concept,feeling,EM02,HA0 Emotion inventory,,the experiencing of affective and emotional states,wn30-00026192-n
-mood,Concept,mood,EM03,HA0 Emotion inventory,,a characteristic (habitual or relatively temporary) state of feeling,wn30-07551052-n
-fear,Concept,fear,EM04,HA0 Emotion inventory,,an emotion arising in anticipation of danger or pain,wn30-07519253-n
-anger,Concept,anger,EM05,HA0 Emotion inventory,,a strong emotion; a feeling that is oriented toward some real or supposed grievance,wn30-07516354-n
-disgust,Concept,disgust,EM06,HA0 Emotion inventory,,strong feelings of dislike,wn30-07503260-n
-joy,Concept,joy,EM07,HA0 Emotion inventory,,the emotion of great happiness,wn30-07527352-n
-sadness,Concept,sadness,EM08,HA0 Emotion inventory,,A feeling of sorrow or unhappiness.,wn30-07532440-n
-panic,Concept,panic,EM09,HA0 Emotion inventory,,an overwhelming feeling of fear and anxiety,wn30-07520612-n
-nausea,Concept,nausea,EM10,HA0 Emotion inventory,,disgust so strong it makes you feel sick,wn30-07504111-n
-rage,Concept,rage,EM11,HA0 Emotion inventory,,a feeling of intense anger,wn30-07516997-n
-anxiety,Concept,anxiety,EM12,HA0 Emotion inventory,,a vague unpleasant emotion that is experienced in anticipation of some (usually ill-defined) misfortune,wn30-07523905-n
-resentment,Concept,resentment,EM13,HA0 Emotion inventory,,a feeling of deep and bitter anger and ill-will,wn30-07548978-n
-nostalgia,Concept,nostalgia,EM14,HA0 Emotion inventory,,longing for something past,wn30-07487375-n
-warmth,Concept,warmth,EM15,HA0 Emotion inventory,,A feeling of affection or friendly fondness toward someone.,wn30-07546279-n
-heaviness,Concept,heaviness,EM16,HA0 Emotion inventory,,A feeling of sadness that persists over time.,wn30-07532945-n
-freeze,Concept,freeze,EM17,HA0 Emotion inventory,,A brief pause in movement in response to fear.,wn30-01063697-n
-flood,Concept,flood,EM18,HA0 Emotion inventory,,An overwhelming amount of emotion.,wn30-13775706-n
-sting,Concept,sting,EM19,HA0 Emotion inventory,,A sudden feeling of emotional hurt or distress.,wn30-14329762-n
-scar,Concept,scar (emotional),EM20,HA0 Emotion inventory,,A lasting sign of emotional harm after a distressing experience.,
-entity,Concept,entity,,supporting category,,that which is perceived or known or inferred to have its own distinct existence (living or nonliving),wn30-00001740-n
-abstraction,Concept,abstraction,,supporting category,,a general concept formed by extracting common features from specific examples,wn30-00002137-n
-attribute,Concept,attribute,,supporting category,,an abstraction belonging to or characteristic of an entity,wn30-00024264-n
-psychological_feature,Concept,psychological feature,,supporting category,,a feature of the mental life of a living organism,wn30-00023100-n
-symptom,Concept,symptom,,supporting category,,(medicine) any sensation or change in bodily function that is experienced by a patient and is associated with a particular disease,wn30-14299637-n
-heaviness_literal,SourceDomain,physical weight,,HA2 context source,,the property of being comparatively great in weight,wn30-05027529-n
-flood_literal,SourceDomain,overflowing water,,HA2 context source,,the rising of a body of water and its overflowing onto normally dry land,wn30-11454591-n
-SCHEMA_CONTAINER,ImageSchema,CONTAINER,,Class 04 repertoire,canonical,"A bounded region with an interior, boundary, and exterior that can enclose or be crossed.",
-SCHEMA_PATH,ImageSchema,PATH,,Class 04 repertoire,canonical,"A directed trajectory from a source along a route toward a goal, optionally with obstacles.",
-SCHEMA_FORCE,ImageSchema,FORCE,,Class 04 repertoire,canonical,"A physical interaction involving push, pull, weight, impact, blockage, or counterforce.",
-SCHEMA_BALANCE,ImageSchema,BALANCE,,Class 04 repertoire,canonical,A symmetrical equilibrium maintained or tipped by competing weights or forces.,
-SCHEMA_UP_DOWN,ImageSchema,UP-DOWN,,Class 04 repertoire,canonical,"Vertical spatial orientation used to structure quantity, intensity, or affective valence.",
-SCHEMA_LINK,ImageSchema,LINK,,Class 04 repertoire,canonical,"A physical bond or tie connecting two entities that can hold, tighten, or be severed.",
-SCHEMA_PART_WHOLE,ImageSchema,PART-WHOLE,,Class 04 repertoire,canonical,A compositional relation in which constituent parts belong to and configure a larger whole.,
-SCHEMA_TEMPERATURE,ImageSchema,TEMPERATURE,,HA3 domain finding,outside_repertoire,"A thermal bodily pattern (warmth vs. coldness) outside the seven-schema repertoire, recorded as a domain finding rather than force-fitted.",
-EXP_01,Expression,kept her emotions bottled up inside,EM01,HA3 expression bank,figurative,She kept her emotions bottled up inside throughout the meeting.,
-EXP_02,Expression,feeling of relief washed over him,EM02,HA3 expression bank,figurative,A feeling of relief washed over him as he stepped out of the exam room.,
-EXP_03,Expression,mood lifted,EM03,HA3 expression bank,figurative,Her mood lifted after the long conversation with her sister.,
-EXP_04,Expression,overcame his fear,EM04,HA3 expression bank,figurative,He overcame his fear of public speaking before the conference.,
-EXP_05,Expression,anger boiled over,EM05,HA3 expression bank,figurative,His anger boiled over when the committee ignored his warning.,
-EXP_06,Expression,filled him with disgust,EM06,HA3 expression bank,figurative,The spoiled food filled him with disgust.,
-EXP_07,Expression,spirits soared with joy,EM07,HA3 expression bank,figurative,Her spirits soared with joy when her friend arrived at the station.,
-EXP_08,Expression,sank into a deep sadness,EM08,HA3 expression bank,figurative,He sank into a deep sadness after their farewell.,
-EXP_09,Expression,Panic rose in his chest,EM09,HA3 expression bank,mixed,Panic rose in his chest as he searched for the missing child.,
-EXP_10,Expression,filled her with nausea,EM10,HA3 expression bank,figurative,The cruelty of the scheme filled her with nausea.,
-EXP_11,Expression,keep his rage in balance,EM11,HA3 expression bank,figurative,He struggled to keep his rage in balance during the tense hearing.,
-EXP_12,Expression,her anxiety mounting,EM12,HA3 expression bank,figurative,"She paced the hallway while waiting for the exam results, her anxiety mounting.",
-EXP_13,Expression,drove a wedge of resentment between the two colleagues,EM13,HA3 expression bank,figurative,Years of unfair treatment drove a wedge of resentment between the two colleagues.,
-EXP_14,Expression,drew her back along a path of nostalgia,EM14,HA3 expression bank,figurative,The old photograph drew her back along a path of nostalgia.,
-EXP_15,Expression,warmth toward the friends,EM15,HA3 expression bank,figurative,She felt genuine warmth toward the friends who had supported her.,
-EXP_16,Expression,carried a heaviness,EM16,HA3 expression bank,figurative,She carried a heaviness in her chest for weeks after the farewell.,
-EXP_17,Expression,brief freeze in her movements,EM17,HA3 expression bank,literal,A brief freeze in her movements followed a sudden surge of fear.,
-EXP_18,Expression,flood of joy washed over her,EM18,HA3 expression bank,figurative,A flood of joy washed over her when the news arrived.,
-EXP_19,Expression,sharp sting of rejection,EM19,HA3 expression bank,figurative,She felt the sharp sting of rejection long after the meeting ended.,
-EXP_20,Expression,left an emotional scar that remained part of her memory,EM20,HA3 expression bank,figurative,The betrayal left an emotional scar that remained part of her memory.,
-FRAME_Cause_harm,Frame,Cause harm,,HA3 frame layer,,Structured situation frame: Cause harm,
-FRAME_Emotion_change,Frame,Emotion change,,HA3 frame layer,,Structured situation frame: Emotion change,
-FRAME_Emotion_containment,Frame,Emotion containment,,HA3 frame layer,,Structured situation frame: Emotion containment,
-FRAME_Emotion_directed,Frame,Emotion directed,,HA3 frame layer,,Structured situation frame: Emotion directed,
-FRAME_Emotion_heat,Frame,Emotion heat,,HA3 frame layer,,Structured situation frame: Emotion heat,
-FRAME_Enduring_harm,Frame,Enduring harm,,HA3 frame layer,,Structured situation frame: Enduring harm,
-FRAME_Experiencer_focus,Frame,Experiencer focus,,HA3 frame layer,,Structured situation frame: Experiencer focus,
-FRAME_Experiencer_obj,Frame,Experiencer obj,,HA3 frame layer,,Structured situation frame: Experiencer obj,
-FRAME_Fluidic_motion,Frame,Fluidic motion,,HA3 frame layer,,Structured situation frame: Fluidic motion,
-FRAME_Motion_pause,Frame,Motion pause,,HA3 frame layer,,Structured situation frame: Motion pause,
-FRAME_Overcoming_obstacle,Frame,Overcoming obstacle,,HA3 frame layer,,Structured situation frame: Overcoming obstacle,
-FRAME_Personal_relationship,Frame,Personal relationship,,HA3 frame layer,,Structured situation frame: Personal relationship,
-FRAME_Remembering_experience,Frame,Remembering experience,,HA3 frame layer,,Structured situation frame: Remembering experience,
-FRAME_Self_control,Frame,Self control,,HA3 frame layer,,Structured situation frame: Self control,
+id,node_type,label,concept_id,origin,repertoire_status,definition,wordnet_synset,use_type
+emotion,Concept,emotion,EM01,HA0 Emotion inventory,,"A strong affective response to an event or situation, with a characteristic subjective experience.",wn30-07480068-n,
+feeling,Concept,feeling,EM02,HA0 Emotion inventory,,the experiencing of affective and emotional states,wn30-00026192-n,
+mood,Concept,mood,EM03,HA0 Emotion inventory,,a characteristic (habitual or relatively temporary) state of feeling,wn30-07551052-n,
+fear,Concept,fear,EM04,HA0 Emotion inventory,,an emotion arising in anticipation of danger or pain,wn30-07519253-n,
+anger,Concept,anger,EM05,HA0 Emotion inventory,,a strong emotion; a feeling that is oriented toward some real or supposed grievance,wn30-07516354-n,
+disgust,Concept,disgust,EM06,HA0 Emotion inventory,,strong feelings of dislike,wn30-07503260-n,
+joy,Concept,joy,EM07,HA0 Emotion inventory,,the emotion of great happiness,wn30-07527352-n,
+sadness,Concept,sadness,EM08,HA0 Emotion inventory,,A feeling of sorrow or unhappiness.,wn30-07532440-n,
+panic,Concept,panic,EM09,HA0 Emotion inventory,,an overwhelming feeling of fear and anxiety,wn30-07520612-n,
+nausea,Concept,nausea,EM10,HA0 Emotion inventory,,disgust so strong it makes you feel sick,wn30-07504111-n,
+rage,Concept,rage,EM11,HA0 Emotion inventory,,a feeling of intense anger,wn30-07516997-n,
+anxiety,Concept,anxiety,EM12,HA0 Emotion inventory,,a vague unpleasant emotion that is experienced in anticipation of some (usually ill-defined) misfortune,wn30-07523905-n,
+resentment,Concept,resentment,EM13,HA0 Emotion inventory,,a feeling of deep and bitter anger and ill-will,wn30-07548978-n,
+nostalgia,Concept,nostalgia,EM14,HA0 Emotion inventory,,longing for something past,wn30-07487375-n,
+warmth,Concept,warmth,EM15,HA0 Emotion inventory,,A feeling of affection or friendly fondness toward someone.,wn30-07546279-n,
+heaviness,Concept,heaviness,EM16,HA0 Emotion inventory,,A feeling of sadness that persists over time.,wn30-07532945-n,
+freeze,Concept,freeze,EM17,HA0 Emotion inventory,,A brief pause in movement in response to fear.,wn30-01063697-n,
+flood,Concept,flood,EM18,HA0 Emotion inventory,,An overwhelming amount of emotion.,wn30-13775706-n,
+sting,Concept,sting,EM19,HA0 Emotion inventory,,A sudden feeling of emotional hurt or distress.,wn30-14329762-n,
+scar,Concept,scar (emotional),EM20,HA0 Emotion inventory,,A lasting sign of emotional harm after a distressing experience.,,
+entity,Concept,entity,,supporting category,,that which is perceived or known or inferred to have its own distinct existence (living or nonliving),wn30-00001740-n,
+abstraction,Concept,abstraction,,supporting category,,a general concept formed by extracting common features from specific examples,wn30-00002137-n,
+attribute,Concept,attribute,,supporting category,,an abstraction belonging to or characteristic of an entity,wn30-00024264-n,
+psychological_feature,Concept,psychological feature,,supporting category,,a feature of the mental life of a living organism,wn30-00023100-n,
+symptom,Concept,symptom,,supporting category,,(medicine) any sensation or change in bodily function that is experienced by a patient and is associated with a particular disease,wn30-14299637-n,
+heaviness_literal,SourceDomain,physical weight,,HA2 context source,,the property of being comparatively great in weight,wn30-05027529-n,
+flood_literal,SourceDomain,overflowing water,,HA2 context source,,the rising of a body of water and its overflowing onto normally dry land,wn30-11454591-n,
+SCHEMA_CONTAINER,ImageSchema,CONTAINER,,Class 04 repertoire,canonical,"A bounded region with an interior, boundary, and exterior that can enclose or be crossed.",,
+SCHEMA_PATH,ImageSchema,PATH,,Class 04 repertoire,canonical,"A directed trajectory from a source along a route toward a goal, optionally with obstacles.",,
+SCHEMA_FORCE,ImageSchema,FORCE,,Class 04 repertoire,canonical,"A physical interaction involving push, pull, weight, impact, blockage, or counterforce.",,
+SCHEMA_BALANCE,ImageSchema,BALANCE,,Class 04 repertoire,canonical,A symmetrical equilibrium maintained or tipped by competing weights or forces.,,
+SCHEMA_UP_DOWN,ImageSchema,UP-DOWN,,Class 04 repertoire,canonical,"Vertical spatial orientation used to structure quantity, intensity, or affective valence.",,
+SCHEMA_LINK,ImageSchema,LINK,,Class 04 repertoire,canonical,"A physical bond or tie connecting two entities that can hold, tighten, or be severed.",,
+SCHEMA_PART_WHOLE,ImageSchema,PART-WHOLE,,Class 04 repertoire,canonical,A compositional relation in which constituent parts belong to and configure a larger whole.,,
+SCHEMA_TEMPERATURE,ImageSchema,TEMPERATURE,,HA3 domain finding,outside_repertoire,"A thermal bodily pattern (warmth vs. coldness) outside the seven-schema repertoire, recorded as a domain finding rather than force-fitted.",,
+EXP_01,Expression,kept her emotions bottled up inside,EM01,HA3 expression bank,canonical,She kept her emotions bottled up inside throughout the meeting.,,figurative
+EXP_02,Expression,feeling of relief washed over him,EM02,HA3 expression bank,canonical,A feeling of relief washed over him as he stepped out of the exam room.,,figurative
+EXP_03,Expression,mood lifted,EM03,HA3 expression bank,canonical,Her mood lifted after the long conversation with her sister.,,figurative
+EXP_04,Expression,overcame his fear,EM04,HA3 expression bank,canonical,He overcame his fear of public speaking before the conference.,,figurative
+EXP_05,Expression,anger boiled over,EM05,HA3 expression bank,canonical,His anger boiled over when the committee ignored his warning.,,figurative
+EXP_06,Expression,filled him with disgust,EM06,HA3 expression bank,canonical,The spoiled food filled him with disgust.,,figurative
+EXP_07,Expression,spirits soared with joy,EM07,HA3 expression bank,canonical,Her spirits soared with joy when her friend arrived at the station.,,figurative
+EXP_08,Expression,sank into a deep sadness,EM08,HA3 expression bank,canonical,He sank into a deep sadness after their farewell.,,figurative
+EXP_09,Expression,Panic rose in his chest,EM09,HA3 expression bank,canonical,Panic rose in his chest as he searched for the missing child.,,mixed
+EXP_10,Expression,filled her with nausea,EM10,HA3 expression bank,canonical,The cruelty of the scheme filled her with nausea.,,figurative
+EXP_11,Expression,struggled to keep his rage in balance,EM11,HA3 expression bank,canonical,He struggled to keep his rage in balance during the tense hearing.,,figurative
+EXP_12,Expression,her anxiety mounting,EM12,HA3 expression bank,canonical,"She paced the hallway while waiting for the exam results, her anxiety mounting.",,figurative
+EXP_13,Expression,drove a wedge of resentment between the two colleagues,EM13,HA3 expression bank,canonical,Years of unfair treatment drove a wedge of resentment between the two colleagues.,,figurative
+EXP_14,Expression,drew her back along a path of nostalgia,EM14,HA3 expression bank,canonical,The old photograph drew her back along a path of nostalgia.,,figurative
+EXP_15,Expression,warmth toward the friends,EM15,HA3 expression bank,outside_repertoire,She felt genuine warmth toward the friends who had supported her.,,figurative
+EXP_16,Expression,carried a heaviness,EM16,HA3 expression bank,canonical,She carried a heaviness in her chest for weeks after the farewell.,,figurative
+EXP_17,Expression,brief freeze in her movements,EM17,HA3 expression bank,canonical,A brief freeze in her movements followed a sudden surge of fear.,,literal
+EXP_18,Expression,flood of joy washed over her,EM18,HA3 expression bank,canonical,A flood of joy washed over her when the news arrived.,,figurative
+EXP_19,Expression,sharp sting of rejection,EM19,HA3 expression bank,canonical,She felt the sharp sting of rejection long after the meeting ended.,,figurative
+EXP_20,Expression,left an emotional scar that remained part of her memory,EM20,HA3 expression bank,canonical,The betrayal left an emotional scar that remained part of her memory.,,figurative
+FRAME_Cause_harm,Frame,Cause harm,,HA3 frame layer,,Structured situation frame: Cause harm,,
+FRAME_Emotion_change,Frame,Emotion change,,HA3 frame layer,,Structured situation frame: Emotion change,,
+FRAME_Emotion_containment,Frame,Emotion containment,,HA3 frame layer,,Structured situation frame: Emotion containment,,
+FRAME_Emotion_directed,Frame,Emotion directed,,HA3 frame layer,,Structured situation frame: Emotion directed,,
+FRAME_Emotion_heat,Frame,Emotion heat,,HA3 frame layer,,Structured situation frame: Emotion heat,,
+FRAME_Enduring_harm,Frame,Enduring harm,,HA3 frame layer,,Structured situation frame: Enduring harm,,
+FRAME_Experiencer_focus,Frame,Experiencer focus,,HA3 frame layer,,Structured situation frame: Experiencer focus,,
+FRAME_Experiencer_obj,Frame,Experiencer obj,,HA3 frame layer,,Structured situation frame: Experiencer obj,,
+FRAME_Fluidic_motion,Frame,Fluidic motion,,HA3 frame layer,,Structured situation frame: Fluidic motion,,
+FRAME_Motion_pause,Frame,Motion pause,,HA3 frame layer,,Structured situation frame: Motion pause,,
+FRAME_Overcoming_obstacle,Frame,Overcoming obstacle,,HA3 frame layer,,Structured situation frame: Overcoming obstacle,,
+FRAME_Personal_relationship,Frame,Personal relationship,,HA3 frame layer,,Structured situation frame: Personal relationship,,
+FRAME_Remembering_experience,Frame,Remembering experience,,HA3 frame layer,,Structured situation frame: Remembering experience,,
+FRAME_Self_control,Frame,Self control,,HA3 frame layer,,Structured situation frame: Self control,,

@@ -10,6 +10,7 @@ BASE = Path(__file__).resolve().parent
 if str(BASE) not in sys.path:
     sys.path.insert(0, str(BASE))
 
+from figure_provenance import FIGURE_INPUTS, notebook_source, verify_figure
 from rule_baseline import classify_error, predict_schemas
 
 parser = argparse.ArgumentParser(description=__doc__)
@@ -42,6 +43,8 @@ ha2_concepts = read_csv(BASE / "data/ha2_concepts.csv")
 ha2_sources = read_csv(BASE / "data/ha2_metaphor_sources.csv")
 ha2_edges = read_csv(BASE / "data/ha2_edges.csv")
 schemas = read_csv(BASE / "data/schemas.csv")
+expression_sources = read_csv(BASE / "data/expressions.csv")
+manual_notes = read_csv(BASE / "data/manual_error_analysis.csv")
 annotations = read_csv(BASE / "annotations.csv")
 nodes = read_csv(BASE / "nodes.csv")
 edges = read_csv(BASE / "edges.csv")
@@ -53,23 +56,38 @@ schema_summary = read_csv(BASE / "results/schema_summary.csv")
 assert len(annotations) == 20, f"Expected 20 annotations, got {len(annotations)}"
 inv_targets = {r["id"] for r in ha2_concepts if r["origin"] == "HA0 Emotion inventory"}
 assert {r["target"] for r in annotations} == inv_targets, "Annotations must cover all 20 Emotion concepts"
-valid_schemas = {r["label"] for r in schemas}
+repertoire_by_schema = {r["label"]: r["repertoire_status"] for r in schemas}
+valid_schemas = set(repertoire_by_schema)
 required_fields = [
     "annotation_id", "concept_id", "target", "sentence", "expression",
-    "context_span", "use_type", "frame", "primary_schema", "primary_confidence",
+    "context_span", "use_type", "repertoire_status", "frame", "primary_schema", "primary_confidence",
     "schemas", "confidence", "bodily_pattern", "rationale", "provenance",
 ]
-for row in annotations:
+for source, row in zip(expression_sources, annotations, strict=True):
+    ann_id = row["annotation_id"]
+    for field, value in source.items():
+        expected = "" if field == "secondary_confidence" and value == "0" else value
+        assert row[field] == expected, f"Annotation diverges from input: {ann_id}, {field}"
     for col in required_fields:
-        assert row[col].strip(), f"Empty required field {col} in {row['annotation_id']}"
+        assert row[col].strip(), f"Empty required field {col} in {ann_id}"
+    for col in ("expression", "context_span"):
+        assert row[col] in row["sentence"], f"{col} is not a sentence span: {ann_id}"
     assert row["primary_schema"] in valid_schemas
     assert int(row["primary_confidence"]) in {1, 2, 3}
+    assigned = [row["primary_schema"]]
     if row["secondary_schema"]:
         assert row["secondary_schema"] in valid_schemas
         assert row["secondary_schema"] != row["primary_schema"]
         assert int(row["secondary_confidence"]) in {1, 2, 3}
+        assigned.append(row["secondary_schema"])
     else:
         assert row["secondary_confidence"] == ""
+    expected_repertoire = (
+        "outside_repertoire"
+        if any(repertoire_by_schema[schema] == "outside_repertoire" for schema in assigned)
+        else "canonical"
+    )
+    assert row["repertoire_status"] == expected_repertoire, ann_id
 
 # At least two schemas added (we have 8: 7 canonical + 1 outside-repertoire finding)
 used_schemas = {r["primary_schema"] for r in annotations} | {
@@ -86,6 +104,11 @@ assert sum(1 for r in nodes if r["node_type"] == "Concept") == 25
 assert sum(1 for r in nodes if r["node_type"] == "SourceDomain") == 2
 assert sum(1 for r in nodes if r["node_type"] == "ImageSchema") == 8
 assert sum(1 for r in nodes if r["node_type"] == "Expression") == 20
+nodes_by_id = {r["id"]: r for r in nodes}
+for row in annotations:
+    node = nodes_by_id[row["annotation_id"]]
+    assert node["use_type"] == row["use_type"]
+    assert node["repertoire_status"] == row["repertoire_status"]
 
 edge_triples = [(r["source"], r["target"], r["edge_type"]) for r in edges]
 assert len(edge_triples) == len(set(edge_triples)), "Duplicate (source, target, edge_type) edges"
@@ -103,21 +126,39 @@ assert exported_ha2_triples == ha2_triples
 
 # 4. Independently recompute rule-based baseline and verify audit table
 assert len(audit) == 20
+notes_by_id = {r["annotation_id"]: r for r in manual_notes}
+assert len(notes_by_id) == len(manual_notes) == 9
+reviewed_errors = set()
 primary_matches = 0
-for ann, aud in zip(annotations, audit):
+exact_sets = 0
+for ann, aud in zip(annotations, audit, strict=True):
     assert ann["annotation_id"] == aud["annotation_id"]
     pred = predict_schemas(ann["expression"], ann["sentence"])
-    cat, _ = classify_error(ann, pred)
     assert pred["rule_primary"] == aud["rule_primary"], (ann["annotation_id"], pred, aud)
     assert pred["rule_all_schemas"] == aud["rule_all_schemas"]
-    assert cat == aud["error_category"]
-    assert aud["manual_error_analysis"].strip()
-    if pred["rule_primary"] == ann["primary_schema"]:
+    assert classify_error(ann, pred) == aud["error_category"]
+    primary_match = pred["rule_primary"] == ann["primary_schema"]
+    gold_set = {ann["primary_schema"], ann["secondary_schema"]} - {""}
+    pred_set = set(pred["rule_all_schemas"].split("; ")) - {"NONE"}
+    exact_match = gold_set == pred_set
+    assert aud["primary_match"] == str(primary_match)
+    assert aud["exact_set_match"] == str(exact_match)
+    exact_sets += exact_match
+    if primary_match:
         primary_matches += 1
+        assert aud["manual_error_analysis"] == ""
+    else:
+        note = notes_by_id[ann["annotation_id"]]
+        assert note["rule_primary"] == pred["rule_primary"]
+        assert note["primary_schema"] == ann["primary_schema"]
+        assert note["analysis"].strip() and aud["manual_error_analysis"] == note["analysis"]
+        reviewed_errors.add(ann["annotation_id"])
+assert reviewed_errors == set(notes_by_id)
 
 metrics_map = {r["metric"]: int(r["value"]) for r in metrics}
 assert metrics_map["primary_exact_match"] == primary_matches == 11
-assert metrics_map["primary_errors_total"] == 9
+assert metrics_map["exact_full_set_match"] == exact_sets == 5
+assert metrics_map["primary_errors_total"] == len(reviewed_errors) == 9
 assert sum(int(r["primary_count"]) for r in schema_summary) == 20
 
 # 5. Verify 300-word interpretation note & one-page annotation guide
@@ -126,24 +167,23 @@ assert len(interp_words) == 300, f"interpretation.md must be 300 words, got {len
 guide_text = (BASE / "annotation_guide.md").read_text(encoding="utf-8")
 for section in ["## 1.", "## 2.", "## 3.", "## 4.", "## 5."]:
     assert section in guide_text, f"Missing section {section} in annotation_guide.md"
+assert (BASE / "annotation_guide.pdf").read_bytes().startswith(b"%PDF-")
 
-# 6. Verify figures exist and are non-empty PNGs
-for png_rel in ["network.png", "results/rule_audit.png"]:
-    raw = (BASE / png_rel).read_bytes()
-    assert raw[:8] == b"\x89PNG\r\n\x1a\n" and len(raw) > 10_000, f"Invalid PNG: {png_rel}"
-
-# 7. SHA-256 manifest check / write
+# 6. SHA-256 manifest check / write
 tracked_files = sorted([
     "HA3_schema_graph.ipynb",
     "README.md",
     "annotation_guide.md",
+    "annotation_guide.pdf",
     "annotations.csv",
     "data/expressions.csv",
     "data/ha2_concepts.csv",
     "data/ha2_edges.csv",
     "data/ha2_metaphor_sources.csv",
+    "data/manual_error_analysis.csv",
     "data/schemas.csv",
     "edges.csv",
+    "figure_provenance.py",
     "interpretation.md",
     "network.png",
     "nodes.csv",
@@ -159,14 +199,10 @@ tracked_files = sorted([
 
 def file_digest(rel_path: str) -> dict[str, str]:
     path = BASE / rel_path
+    if rel_path in FIGURE_INPUTS:
+        return {"mode": "figure_inputs", "sha256": verify_figure(BASE, rel_path)}
     if rel_path.endswith(".ipynb"):
-        nb = json.loads(path.read_text(encoding="utf-8"))
-        payload = json.dumps(
-            [{"cell_type": c["cell_type"], "source": c["source"]} for c in nb["cells"]],
-            sort_keys=True,
-            ensure_ascii=False,
-        ).encode("utf-8")
-        return {"mode": "notebook_source", "sha256": hashlib.sha256(payload).hexdigest()}
+        return {"mode": "notebook_source", "sha256": hashlib.sha256(notebook_source(path)).hexdigest()}
     return {"mode": "bytes", "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
 
 
@@ -183,6 +219,6 @@ else:
 print(
     f"Verified HA3_Emotion: 20 expressions, {len(nodes)} typed nodes, {len(edges)} typed edges, "
     f"8 schemas (7 canonical + 1 outside-repertoire), rule baseline {primary_matches}/20 (55%), "
-    f"300-word interpretation, 5-section guide, 2 PNG figures."
+    f"{len(reviewed_errors)} case reviews, 300-word interpretation, 5-section guide, 2 PNG figures."
 )
 print(f"Integrity verified: {len(tracked_files)} files in manifest.json.")

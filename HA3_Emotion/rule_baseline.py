@@ -91,8 +91,8 @@ def predict_schemas(expression: str, sentence: str | None = None) -> dict[str, A
     }
 
 
-def classify_error(row: dict[str, Any], pred: dict[str, Any]) -> tuple[str, str]:
-    """Classify the rule baseline outcome against manual annotation and return (category, analysis)."""
+def classify_error(row: dict[str, Any], pred: dict[str, Any]) -> str:
+    """Classify the baseline outcome against the reference annotation."""
     gold_p = row["primary_schema"]
     gold_s = row["secondary_schema"]
     pred_p = pred["rule_primary"]
@@ -100,54 +100,21 @@ def classify_error(row: dict[str, Any], pred: dict[str, Any]) -> tuple[str, str]
 
     if pred_p == gold_p:
         if gold_s and gold_s not in pred_all:
-            return (
-                "success_partial_coactivation",
-                f"Primary schema {gold_p} matched via lexical cue ({pred['matched_cues']}), but secondary co-activation ({gold_s}) has no trigger in the rule list.",
-            )
-        if not gold_s and len(pred_all) > 1:
-            extra = sorted(pred_all - {gold_p})
-            return (
-                "success_spurious_secondary",
-                f"Primary schema {gold_p} matched, but rule also fired spurious secondary {', '.join(extra)} from surface cues ({pred['matched_cues']}).",
-            )
-        if gold_s and len(pred_all - {gold_p, gold_s}) > 0:
-            extra = sorted(pred_all - {gold_p, gold_s})
-            return (
-                "success_spurious_secondary",
-                f"Primary {gold_p} matched, but preposition cue triggered spurious {', '.join(extra)} ({pred['matched_cues']}) while missing or distorting secondary {gold_s}.",
-            )
-        return (
-            "success",
-            f"Exact match on primary {gold_p}" + (f" and secondary {gold_s}" if gold_s else "") + f" via cues ({pred['matched_cues']}).",
-        )
+            return "success_partial_coactivation"
+        if pred_all - {gold_p, gold_s}:
+            return "success_spurious_secondary"
+        return "success"
 
     if gold_p == "TEMPERATURE":
-        return (
-            "outside_repertoire_miss",
-            f"Gold primary is outside-repertoire TEMPERATURE; rule latched onto preposition cue ({pred['matched_cues']}) and misassigned {pred_p}.",
-        )
+        return "outside_repertoire_miss"
 
     if pred_p == "NONE":
-        return (
-            "missed_implicit_schema",
-            f"No lexical keyword fired for '{row['expression']}'; rule missed {gold_p} because the bodily pattern is encoded by a non-list predicate.",
-        )
+        return "missed_implicit_schema"
 
     if gold_s and pred_p == gold_s:
-        return (
-            "primary_secondary_swap",
-            f"Rule assigned {pred_p} from cue ({pred['matched_cues']}), which is only secondary in this context; primary {gold_p} requires contextual judgment.",
-        )
+        return "primary_secondary_swap"
 
     if row["use_type"] == "literal":
-        return (
-            "false_positive_literal_cue",
-            f"Rule triggered {pred_p} from surface cue ({pred['matched_cues']}) in a literal bodily-response expression; actual pattern is {gold_p}/{gold_s}.",
-        )
+        return "false_positive_literal_cue"
 
-    return (
-        "false_positive_keyword",
-        f"Polysemous cue ({pred['matched_cues']}) triggered {pred_p}, missing the actual relational pattern {gold_p}"
-        + (f" (+ {gold_s})" if gold_s else "")
-        + ".",
-    )
+    return "false_positive_keyword"

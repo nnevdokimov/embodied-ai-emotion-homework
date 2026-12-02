@@ -2,23 +2,27 @@
   "files": {
     "HA3_schema_graph.ipynb": {
       "mode": "notebook_source",
-      "sha256": "aa5f88161f5d131a09be30f418582d455569cbff461d88fd7cbb442a2f5423e4"
+      "sha256": "7e7e4a73f1984c7d6d406fa5a2fa1171a627d053533a13bdc8bd548202c32c44"
     },
     "README.md": {
       "mode": "bytes",
-      "sha256": "b75dc2bf62eb859c2142f484b64c7889df5f7ea7425d23234dcb06cd4fc17a1a"
+      "sha256": "4ea3e8d68d9daace053c7397d489814a3762fff0c2941597df1dd4844635e3d7"
     },
     "annotation_guide.md": {
       "mode": "bytes",
-      "sha256": "8c0e130e71e9ad810c4f2eb69a1174e34bb1aaf485f9e9fbd0d558e130b2e738"
+      "sha256": "4401c0e866f44c82c501608aeeb92f1d9a3e70a78d01a0b8299c23848e71109c"
+    },
+    "annotation_guide.pdf": {
+      "mode": "bytes",
+      "sha256": "b74cd3bfda2b9d11450dd6d3e1bd3568e94dfc25cae11afc8d82945dbbf0df25"
     },
     "annotations.csv": {
       "mode": "bytes",
-      "sha256": "20548466cdec68dd22b073363624287ca3e3c3081d7c3768cd189a8b59897f93"
+      "sha256": "131b5f3e456db158513e329fee9f5574f1f3ec59364d71856874fd6df2f0237d"
     },
     "data/expressions.csv": {
       "mode": "bytes",
-      "sha256": "f66e2e85555e0db26d09651923329a613fb73b02eead6c53910eeba70dc8db95"
+      "sha256": "bd7f08583b60773eb036d789eb4d0ee420f4609da0d0a8eaa6d95e4fdd945d38"
     },
     "data/ha2_concepts.csv": {
       "mode": "bytes",
@@ -32,37 +36,45 @@
       "mode": "bytes",
       "sha256": "ca391e4043d1be6e59b2269f231e3b8298e5d19a2aeb763c7c092d977c752f58"
     },
+    "data/manual_error_analysis.csv": {
+      "mode": "bytes",
+      "sha256": "956607a3fb854146dc9c33d5ae17b70f25e7c27f9886c86a0512eff01bc43de1"
+    },
     "data/schemas.csv": {
       "mode": "bytes",
       "sha256": "3c69fdaf0e1de2a04ec76e4721f67234efc8f898cba54d58940c7d564a21c111"
     },
     "edges.csv": {
       "mode": "bytes",
-      "sha256": "9bcb99969cd697093112129b993a84b5af49a8ae61cf96347cf9a917ea6ee7d9"
+      "sha256": "ce94fad994c3b298c4e482bf10f25f53c3ba2686a54233efab02145358e9126a"
+    },
+    "figure_provenance.py": {
+      "mode": "bytes",
+      "sha256": "9313d9fc663c46976cea58fa3c53aeedaf28b7b7ebfb7c61f4f79d9abb469b90"
     },
     "interpretation.md": {
       "mode": "bytes",
-      "sha256": "5a7ea7eae7c23c390db9d267b4e517ebe1c56df800a13844b54a950fbce64b40"
+      "sha256": "21c567af11a4d390f6c35e88bde2c3faf985d332b085437c367d9900f3094592"
     },
     "network.png": {
-      "mode": "bytes",
-      "sha256": "e7bd5598136d8dda43f08d352bbb2f8925f92f9f103bad5ffc05407e447a9183"
+      "mode": "figure_inputs",
+      "sha256": "46b5509437e510a4f2c97f15c7104ef489b055ab41f7acdcdf345b2ea710130a"
     },
     "nodes.csv": {
       "mode": "bytes",
-      "sha256": "48e01730565f92c3a01ed2bdedd8590d5cd1600e2f23848be0fec238346f86b4"
+      "sha256": "fa860c52f3bbf16c7a9fc0a0e836689a7db03e9d7f7f646c9ba6dbee450b92d5"
     },
     "requirements.txt": {
       "mode": "bytes",
       "sha256": "4d03256c1f59e12d14525d2645de67901e455e29d2664265987a6be62d6e990e"
     },
     "results/rule_audit.png": {
-      "mode": "bytes",
-      "sha256": "612035a5440b6a6d120757bc425a705923580b2cf0ad39c760e6d17b956fb0a4"
+      "mode": "figure_inputs",
+      "sha256": "a6ee360ffb30fc3d30e17884d3b3bd7dab98349291c2e95bd9e6c7d128ba1a09"
     },
     "results/rule_baseline_audit.csv": {
       "mode": "bytes",
-      "sha256": "ee75ba2d07d1e2c8120428b7fc0672cbaeb6231f500f3c03ba4f4628e54a1bc8"
+      "sha256": "5a486ddc0fa3c619e9d723a7d3691d905c7e6738871922770dee4f6fb65aef64"
     },
     "results/rule_metrics.csv": {
       "mode": "bytes",
@@ -70,15 +82,15 @@
     },
     "results/schema_summary.csv": {
       "mode": "bytes",
-      "sha256": "3a977a2e74a5490646c8527c046c03f8d2413a7dafac3b9b129411be1db82a4b"
+      "sha256": "a95799f9f121d734cc509dfc59feeca761d14f1e001c4beaf01f97e38bf94db9"
     },
     "rule_baseline.py": {
       "mode": "bytes",
-      "sha256": "dbb1d105d91fae0985169b9203864cda93c9d27ade776d2e06d857a1e0ebbc1d"
+      "sha256": "8cd814e86784d937ee76a5c970091ad5275357f4000a6941dea8001f2897017d"
     },
     "verify_submission.py": {
       "mode": "bytes",
-      "sha256": "3a76eeca21cbb68f1d24f0e11f36f778786d40f82660a3f1494e2648077db381"
+      "sha256": "03d7e2c10508086cfaec453134e4c292d4f9397325bb7ffe2c035bda7ac79d74"
     }
   },
   "format": 1

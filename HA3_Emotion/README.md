@@ -6,12 +6,12 @@ This submission extends the **HA2 Emotion semantic network** (25 taxonomy concep
 
 - **`annotations.csv`** — 20 contextualized expression annotations with `expression`, `target`, `schemas`, `confidence` (separate 1–3 confidences for primary and secondary schemas), `context_span`, `bodily_pattern`, `rationale`, `alternative_analysis`, and `provenance`.
 - **`nodes.csv`** — 69 typed nodes across 5 explicit `node_type` categories: `Concept` (25), `SourceDomain` (2), `ImageSchema` (8: 7 canonical Class 04 schemas + 1 outside-repertoire finding `TEMPERATURE`), `Expression` (20), and `Frame` (14).
-- **`edges.csv`** — 142 typed edges preserving all 26 HA2 baseline edges (`is_a`, `associated_with`, `metaphorical_source_for`) and adding `evokes`, `structured_by`, `co_activates_with`, `instantiates`, and `participates_in`.
-- **`annotation_guide.md`** — One-page annotation guide (seven schemas + outside-repertoire policy, 1–3 confidence scale, primary/secondary co-activation rule, two worked examples, reconciliation rule).
+- **`edges.csv`** — 141 typed edges preserving all 26 HA2 baseline edges (`is_a`, `associated_with`, `metaphorical_source_for`) and adding `evokes`, `structured_by`, `co_activates_with`, `instantiates`, and `participates_in`.
+- **`annotation_guide.pdf`** — One-page guide with seven schema definitions, a confidence scale, a co-activation rule, two worked examples, and a reconciliation rule. The editable source is `annotation_guide.md`.
 - **`interpretation.md`** — 300-word analysis of which annotations would change if the context changed.
-- **`rule_baseline.py`** & **`results/rule_baseline_audit.csv`** — Transparent lexical rule-based baseline and row-by-row manual error audit (`55%` primary accuracy, `9` primary errors across 5 failure categories).
+- **`rule_baseline.py`** and **`results/rule_baseline_audit.csv`** — Lexical baseline with 55% primary accuracy and 25% exact label-set accuracy. The audit joins the nine individual error analyses from `data/manual_error_analysis.csv`.
 - **`HA3_schema_graph.ipynb`** — Reproducible notebook generating all CSVs and figures (`network.png`, `results/rule_audit.png`).
-- **`verify_submission.py`** & **`manifest.json`** — Independent stdlib regression and SHA-256 integrity checks.
+- **`verify_submission.py`** and **`manifest.json`** — Independent checks of annotation spans, audit coverage, graph structure, and file integrity.
 
 ## Reproduce
 
@@ -23,4 +23,4 @@ python3 -m jupyter nbconvert --to notebook --execute --inplace HA3_schema_graph.
 python3 verify_submission.py
 ```
 
-To refresh `manifest.json` after an intentional revision, run `python3 verify_submission.py --write-manifest`.
+The verifier checks PNG structure and the embedded fingerprint of each figure's source code and input tables. Matplotlib and the local font renderer can produce different pixel bytes for those inputs. The manifest checks the contents of the other files, using the source cells for the notebook. A regular rerun uses the existing manifest. To record intentional changes after regenerating the outputs, run `python3 verify_submission.py --write-manifest`.

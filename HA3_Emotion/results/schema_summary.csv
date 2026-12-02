@@ -5,5 +5,5 @@ SCHEMA_UP_DOWN,UP-DOWN,canonical,5,1,6,2.8,1.0,"anger, anxiety, joy, mood, panic
 SCHEMA_PATH,PATH,canonical,1,3,4,3.0,1.0,"fear, feeling, freeze, nostalgia"
 SCHEMA_LINK,LINK,canonical,1,1,2,3.0,1.0,"resentment, warmth"
 SCHEMA_BALANCE,BALANCE,canonical,1,0,1,3.0,NA,rage
-SCHEMA_PART_WHOLE,PART-WHOLE,canonical,1,0,1,2.0,NA,scar
+SCHEMA_PART_WHOLE,PART-WHOLE,canonical,1,0,1,3.0,NA,scar
 SCHEMA_TEMPERATURE,TEMPERATURE,outside_repertoire,1,0,1,3.0,NA,warmth

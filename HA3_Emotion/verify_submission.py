@@ -127,7 +127,7 @@ assert exported_ha2_triples == ha2_triples
 # 4. Independently recompute rule-based baseline and verify audit table
 assert len(audit) == 20
 notes_by_id = {r["annotation_id"]: r for r in manual_notes}
-assert len(notes_by_id) == len(manual_notes) == 9
+assert len(notes_by_id) == len(manual_notes), "Duplicate manual review IDs"
 reviewed_errors = set()
 primary_matches = 0
 exact_sets = 0
@@ -146,19 +146,21 @@ for ann, aud in zip(annotations, audit, strict=True):
     exact_sets += exact_match
     if primary_match:
         primary_matches += 1
-        assert aud["manual_error_analysis"] == ""
-    else:
+    if not primary_match or not exact_match:
+        assert ann["annotation_id"] in notes_by_id, f"Missing manual review: {ann['annotation_id']}"
         note = notes_by_id[ann["annotation_id"]]
         assert note["rule_primary"] == pred["rule_primary"]
         assert note["primary_schema"] == ann["primary_schema"]
         assert note["analysis"].strip() and aud["manual_error_analysis"] == note["analysis"]
         reviewed_errors.add(ann["annotation_id"])
+    else:
+        assert aud["manual_error_analysis"] == ""
 assert reviewed_errors == set(notes_by_id)
 
 metrics_map = {r["metric"]: int(r["value"]) for r in metrics}
 assert metrics_map["primary_exact_match"] == primary_matches == 11
 assert metrics_map["exact_full_set_match"] == exact_sets == 5
-assert metrics_map["primary_errors_total"] == len(reviewed_errors) == 9
+assert metrics_map["primary_errors_total"] == len(annotations) - primary_matches == 9
 assert sum(int(r["primary_count"]) for r in schema_summary) == 20
 
 # 5. Verify 300-word interpretation note & one-page annotation guide

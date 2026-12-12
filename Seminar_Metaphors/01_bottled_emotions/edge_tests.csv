@@ -1,0 +1,6 @@
+source,relation,target,target_source,target_relation,target_target,status,conflict_type,rationale,context_span,annotator,provenance
+S01_bottle,contains,S01_liquid,T01_person,experiences,emotion,preserved,,The bottle contains liquid; the woman experiences and retains the emotions in this context.,throughout the meeting,team_emotion,seminar_relation_analysis
+S01_bottle,has_part,S01_opening,,,,omitted,,The bottle opening has no separate target node. It remains in the fixed source denominator.,throughout the meeting,team_emotion,seminar_relation_analysis
+S01_stopper,closes,S01_opening,,,,omitted,,"The physical closing relation has an unmapped opening; this is omission, not contradiction.",throughout the meeting,team_emotion,seminar_relation_analysis
+S01_stopper,blocks,S01_release,T01_restraint,suppresses,T01_expression,preserved,,"Closure blocks release as restraint suppresses expression. Agent, affected process and inhibitory polarity align.",throughout the meeting,team_emotion,seminar_relation_analysis
+S01_release,releases,S01_liquid,T01_expression,expresses,emotion,preserved,,Releasing liquid corresponds to expressing emotion. Both concern the contents becoming outwardly manifest.,throughout the meeting,team_emotion,seminar_relation_analysis

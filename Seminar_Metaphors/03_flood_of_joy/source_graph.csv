@@ -1,0 +1,9 @@
+graph,source,source_label,relation,target,target_label,scope,evidence,rationale,context_span,annotator,provenance
+S,flood_literal,overflowing water,involves,S18_water,water,selected,flood,The existing HA2 source node denotes a physical overflow of water.,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18
+S,flood_literal,overflowing water,crosses,S18_boundary,usual water boundary,selected,flood,A flood exceeds a usual water boundary; no specific riverbank is stated.,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18
+S,flood_literal,overflowing water,has_flow,S18_current,water current,selected,washed over,The source scenario includes moving water.,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18
+S,S18_current,water current,moves,S18_water,water,selected,washed over,The current carries water across an affected body.,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18
+S,S18_current,water current,washes_over,S18_body,body in the path of water,selected,washed over her,The literal source relation is water flowing over a body.,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18
+S,S18_boundary,usual water boundary,normally_confines,S18_water,water,selected,flood,A usual boundary limits water before the overflow; the boundary is inferred.,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18
+S,flood_literal,overflowing water,structured_by,SCHEMA_CONTAINER,CONTAINER,schema_anchor,flood,The inferred normal boundary and its crossing supply CONTAINER.,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18
+S,S18_current,water current,structured_by,SCHEMA_FORCE,FORCE,schema_anchor,washed over,Impingement of moving water supplies FORCE; its magnitude is unspecified.,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18

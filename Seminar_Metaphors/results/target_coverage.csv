@@ -1,0 +1,27 @@
+case_id,source,relation,target,status,preserved_source_count,conflicting_source_count,rationale
+bottled_good,T01_person,experiences,emotion,covered,1,0,Explained by a preserved source relation.
+bottled_good,T01_person,applies,T01_restraint,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_good,T01_restraint,suppresses,T01_expression,covered,1,0,Explained by a preserved source relation.
+bottled_good,T01_expression,expresses,emotion,covered,1,0,Explained by a preserved source relation.
+bottled_good,T01_restraint,occurs_during,T01_meeting,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+anger_good,T05_person,experiences,anger,covered,1,0,Explained by a preserved source relation.
+anger_good,T05_ignored_warning,triggers,anger,covered,1,0,Explained by a preserved source relation.
+anger_good,T05_person,has_control_limit,T05_threshold,covered,1,0,Explained by a preserved source relation.
+anger_good,T05_outburst,expresses,anger,covered,1,0,Explained by a preserved source relation.
+anger_good,T05_outburst,crosses,T05_threshold,covered,1,0,Explained by a preserved source relation.
+flood_good,flood,has_emotional_content,joy,covered,1,0,Explained by a preserved source relation.
+flood_good,T18_person,experiences,joy,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+flood_good,T18_news,triggers,flood,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+flood_good,flood,overwhelms,T18_person,covered,1,0,Explained by a preserved source relation.
+bottled_bad_mapping,T01_person,experiences,emotion,covered,1,0,Explained by a preserved source relation.
+bottled_bad_mapping,T01_person,applies,T01_restraint,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_bad_mapping,T01_restraint,suppresses,T01_expression,conflicting,0,1,Referenced by an explicitly conflicting source correspondence.
+bottled_bad_mapping,T01_expression,expresses,emotion,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_bad_mapping,T01_restraint,occurs_during,T01_meeting,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_literal_context,LIT_bottle,contains,LIT_liquid,covered,1,0,Explained by a preserved source relation.
+bottled_literal_context,LIT_bottle,has_part,LIT_opening,covered,1,0,Explained by a preserved source relation.
+bottled_literal_context,LIT_stopper,closes,LIT_opening,covered,1,0,Explained by a preserved source relation.
+bottled_literal_context,LIT_stopper,blocks,LIT_release,covered,1,0,Explained by a preserved source relation.
+bottled_literal_context,LIT_release,releases,LIT_liquid,covered,1,0,Explained by a preserved source relation.
+bottled_literal_context,LIT_technician,seals,LIT_bottle,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_literal_context,LIT_inspection,checks,LIT_stopper,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.

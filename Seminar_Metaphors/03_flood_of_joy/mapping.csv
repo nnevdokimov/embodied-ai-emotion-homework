@@ -1,0 +1,5 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note
+flood_literal,flood,Физический разлив соответствует наплыву эмоций (EM18).,2,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18,
+S18_water,joy,"Вода соответствует радости (EM07), содержанию наплыва.",2,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18,
+S18_body,T18_person,"Тело, омываемое водой, соответствует человеку, охваченному радостью.",2,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18,
+S18_current,flood,Течение передаёт динамику того же эмоционального наплыва; это соответствие не один-к-одному.,2,when the news arrived,team_emotion,seminar_extension; HA3 EXP_18,Shares its target with flood_literal.

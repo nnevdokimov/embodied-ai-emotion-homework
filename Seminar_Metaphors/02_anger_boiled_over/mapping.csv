@@ -1,0 +1,6 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note
+S05_vessel,T05_person,"Сосуд соответствует человеку, испытывающему гнев.",3,when the committee ignored his warning,team_emotion,seminar_extension; HA3 EXP_05,
+S05_liquid,anger,Кипящая жидкость соответствует гневу.,3,when the committee ignored his warning,team_emotion,seminar_extension; HA3 EXP_05,
+S05_rim,T05_threshold,Край сосуда соответствует пределу сдерживания.,2,when the committee ignored his warning,team_emotion,seminar_extension; HA3 EXP_05,Limit of restraint is inferred.
+S05_overflow,T05_outburst,Переливание через край соответствует вспышке гнева.,3,when the committee ignored his warning,team_emotion,seminar_extension; HA3 EXP_05,
+S05_heat,T05_ignored_warning,Нагрев и игнорирование предупреждения играют роль факторов усиления; это контекстная гипотеза.,2,when the committee ignored his warning,team_emotion,seminar_extension; HA3 EXP_05,Contextual trigger is inferred.

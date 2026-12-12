@@ -1,0 +1,5 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note
+S01_bottle,T01_person,"Ёмкость соответствует человеку, который удерживает чувства внутри.",3,throughout the meeting,team_emotion,seminar_extension; HA3 EXP_01,
+S01_liquid,emotion,Содержимое соответствует эмоциям.,3,throughout the meeting,team_emotion,seminar_extension; HA3 EXP_01,
+S01_stopper,T01_restraint,Закупоривание соответствует сдерживанию.,3,throughout the meeting,team_emotion,seminar_extension; HA3 EXP_01,
+S01_release,T01_expression,Выход жидкости соответствует выражению чувств.,3,throughout the meeting,team_emotion,seminar_extension; HA3 EXP_01,

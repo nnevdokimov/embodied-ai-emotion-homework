@@ -1,0 +1,6 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note
+S01_bottle,LIT_bottle,The same physical role is instantiated literally in the laboratory context.,3,inside the lab while checking the seal,team_emotion,authored_literal_control,"Literal role alignment, not an emotion metaphor."
+S01_liquid,LIT_liquid,The same physical role is instantiated literally in the laboratory context.,3,inside the lab while checking the seal,team_emotion,authored_literal_control,"Literal role alignment, not an emotion metaphor."
+S01_stopper,LIT_stopper,The same physical role is instantiated literally in the laboratory context.,3,inside the lab while checking the seal,team_emotion,authored_literal_control,"Literal role alignment, not an emotion metaphor."
+S01_opening,LIT_opening,The same physical role is instantiated literally in the laboratory context.,3,inside the lab while checking the seal,team_emotion,authored_literal_control,"Literal role alignment, not an emotion metaphor."
+S01_release,LIT_release,The same physical role is instantiated literally in the laboratory context.,3,inside the lab while checking the seal,team_emotion,authored_literal_control,"Literal role alignment, not an emotion metaphor."

@@ -1,0 +1,7 @@
+graph,source,source_label,relation,target,target_label,scope,evidence,rationale,context_span,annotator,provenance
+S,S05_vessel,vessel,contains,S05_liquid,boiling liquid,selected,boiled over,The literal source scenario contains boiling liquid in a vessel.,when the committee ignored his warning,team_emotion,seminar_extension; HA3 EXP_05
+S,S05_vessel,vessel,has_boundary,S05_rim,vessel rim,selected,over,The vessel rim supplies the boundary crossed in an overflow.,when the committee ignored his warning,team_emotion,seminar_extension; HA3 EXP_05
+S,S05_heat,heat,heats,S05_liquid,boiling liquid,selected,boiled,Heating belongs to the literal boiling scenario; no temperature is specified.,when the committee ignored his warning,team_emotion,seminar_extension; HA3 EXP_05
+S,S05_overflow,overflow,moves,S05_liquid,boiling liquid,selected,boiled over,Overflow carries liquid out of the vessel.,when the committee ignored his warning,team_emotion,seminar_extension; HA3 EXP_05
+S,S05_overflow,overflow,crosses,S05_rim,vessel rim,selected,over,The overflow crosses the vessel boundary.,when the committee ignored his warning,team_emotion,seminar_extension; HA3 EXP_05
+S,S05_vessel,vessel,structured_by,SCHEMA_CONTAINER,CONTAINER,schema_anchor,boiled over,"The vessel supplies the interior, rim and exterior.",when the committee ignored his warning,team_emotion,seminar_extension; HA3 EXP_05

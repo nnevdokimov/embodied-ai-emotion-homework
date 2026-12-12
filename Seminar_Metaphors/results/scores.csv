@@ -1,0 +1,6 @@
+case_id,title,case_type,preserved_source_edges,selected_source_edges,covered_target_edges,target_edges_in_scope,nonconflicting_tests,tested_correspondences,conflicts,P,Cov,NC,matched_target_nodes,target_nodes_in_scope,node_coverage_baseline,label_intersection,label_union,label_jaccard
+bottled_good,Bottled emotions,coherent,3,5,3,5,3,3,0,0.6,0.6,1.0,4,5,0.8,0,10,0.0
+anger_good,Anger boiled over,coherent,5,5,5,5,5,5,0,1.0,1.0,1.0,5,5,1.0,0,10,0.0
+flood_good,A flood of joy,coherent,2,6,2,4,4,4,0,0.3333333333333333,0.5,1.0,3,4,0.75,0,9,0.0
+bottled_bad_mapping,Bottled emotions: reversed roles,deliberately_poor,1,5,1,5,2,3,1,0.2,0.2,0.6666666666666666,4,5,0.8,0,10,0.0
+bottled_literal_context,Bottled liquid: literal context,context_shifted,5,5,5,7,5,5,0,1.0,0.7142857142857143,1.0,5,7,0.7142857142857143,5,7,0.7142857142857143

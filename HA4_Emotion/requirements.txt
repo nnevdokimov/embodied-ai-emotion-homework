@@ -1,0 +1,7 @@
+# Python 3.12. Scoring and cached diagnostics themselves use only stdlib.
+wordfreq==3.1.1
+matplotlib==3.10.7
+numpy==2.3.5
+nbformat==5.10.4
+nbclient==0.10.2
+ipykernel==6.30.1

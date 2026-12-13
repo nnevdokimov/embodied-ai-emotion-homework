@@ -1,0 +1,6 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note,annotation_origin
+S09_magnet,nostalgia,Attraction maps to the nostalgic motivation.,3,despite her plans to stay away,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S09_object,T09_person,The attracted object maps to the experiencer.,2,despite her plans to stay away,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S09_motion,T09_motion,"Motion maps to contemplated return, not observed travel.",2,despite her plans to stay away,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S09_origin,T09_origin,Destination maps to hometown.,3,despite her plans to stay away,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S09_rope,T09_rope,The opposing constraint maps to the prior plan.,2,despite her plans to stay away,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated

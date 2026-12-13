@@ -1,0 +1,2 @@
+case_a,case_b,expected_relation,judgment_origin,rationale
+flood_good,anger_good,approximately tied in qualitative contextual coherence,AI-authored post-review qualitative comparison; not independent human gold,"Both fluid-imagery expressions are readily interpretable in their supplied contexts; a large H difference should be explained by representation, not treated as an objective naturalness difference."

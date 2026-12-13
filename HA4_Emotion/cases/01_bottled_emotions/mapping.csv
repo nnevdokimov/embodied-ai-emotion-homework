@@ -1,0 +1,5 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note,inherited_provenance,annotation_origin
+S01_bottle,T01_person,"Ёмкость соответствует человеку, который удерживает чувства внутри.",3,throughout the meeting,AI-assisted coursework draft,generated annotation inherited from Seminar_Metaphors at be56a19; not corpus evidence,,seminar_extension; HA3 EXP_01,generated
+S01_liquid,emotion,Содержимое соответствует эмоциям.,3,throughout the meeting,AI-assisted coursework draft,generated annotation inherited from Seminar_Metaphors at be56a19; not corpus evidence,,seminar_extension; HA3 EXP_01,generated
+S01_stopper,T01_restraint,Закупоривание соответствует сдерживанию.,3,throughout the meeting,AI-assisted coursework draft,generated annotation inherited from Seminar_Metaphors at be56a19; not corpus evidence,,seminar_extension; HA3 EXP_01,generated
+S01_release,T01_expression,Выход жидкости соответствует выражению чувств.,3,throughout the meeting,AI-assisted coursework draft,generated annotation inherited from Seminar_Metaphors at be56a19; not corpus evidence,,seminar_extension; HA3 EXP_01,generated

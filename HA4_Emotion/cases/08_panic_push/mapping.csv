@@ -1,0 +1,6 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note,annotation_origin
+S08_pusher,panic,The force source is the emotional cause.,2,despite his intention to stay,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S08_force,panic,Pusher and force collapse to one emotional node; this many-to-one choice can lose structure.,2,despite his intention to stay,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S08_person,T08_person,The affected person is preserved.,3,despite his intention to stay,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S08_motion,T08_motion,Propelled movement maps to leaving.,3,despite his intention to stay,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S08_resistance,T08_resistance,Counterforce maps to the prior intention.,2,despite his intention to stay,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated

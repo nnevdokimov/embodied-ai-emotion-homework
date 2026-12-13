@@ -1,0 +1,6 @@
+source,relation,target,target_source,target_relation,target_target,status,conflict_type,rationale,context_span,annotator,provenance,annotation_origin
+S10_wedge,pries_apart,S10_joint,resentment,weakens,T10_joint,preserved,,Both relations damage the connection.,despite their attempts to preserve their friendship,AI-assisted coursework draft,generated contextual relation judgment,generated
+S10_joint,links,S10_first,T10_joint,connects,T10_first,preserved,,The connection links the first participant.,despite their attempts to preserve their friendship,AI-assisted coursework draft,generated contextual relation judgment,generated
+S10_joint,links,S10_second,T10_joint,connects,T10_second,preserved,,The connection links the second participant.,despite their attempts to preserve their friendship,AI-assisted coursework draft,generated contextual relation judgment,generated
+S10_wedge,causes,S10_separation,resentment,causes,T10_separation,preserved,,The separating cause creates distance.,despite their attempts to preserve their friendship,AI-assisted coursework draft,generated contextual relation judgment,generated
+S10_separation,weakens,S10_joint,T10_separation,erodes,T10_joint,preserved,,Separation weakens the connection.,despite their attempts to preserve their friendship,AI-assisted coursework draft,generated contextual relation judgment,generated

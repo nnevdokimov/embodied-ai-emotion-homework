@@ -1,0 +1,6 @@
+source,relation,target,target_source,target_relation,target_target,status,conflict_type,rationale,context_span,annotator,provenance,annotation_origin
+S07_restraint,blocks,S07_release,T07_restraint,suppresses,T07_release,preserved,,Both relations suppress a potential release.,During the hearing,AI-assisted coursework draft,generated contextual relation judgment,generated
+S07_restraint,overcomes,S07_impulse,T07_restraint,overcomes,rage,preserved,,Restraint wins over the impulse in the stated scenario.,During the hearing,AI-assisted coursework draft,generated contextual relation judgment,generated
+S07_impulse,drives,S07_release,rage,prompts,T07_release,preserved,,The impulse motivates release; the release need not actually occur.,During the hearing,AI-assisted coursework draft,generated contextual relation judgment,generated
+S07_person,applies,S07_restraint,T07_person,applies,T07_restraint,preserved,,The agent applies the restraining process.,During the hearing,AI-assisted coursework draft,generated contextual relation judgment,generated
+S07_person,exerts,S07_effort,T07_person,exerts,T07_effort,preserved,,"Fought the urge licenses sustained effort. This is a declared contextual inference, not a physical-energy measurement.",During the hearing,AI-assisted coursework draft,generated contextual relation judgment,generated

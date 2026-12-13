@@ -1,0 +1,13 @@
+case_id,target_term,log10_frequency_per_million,H,H_frequency_residualized,included,exclusion_reason,note
+bottled_good,emotion,1.1900000000000004,0.72,0.7233596309319869,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."
+anger_good,anger,1.42,1.0,1.0104379373230432,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."
+flood_good,flood,1.3399999999999999,0.5833333333333333,0.5913092510420961,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."
+fear_resistance,fear,1.9500000000000002,0.95,0.9767488172676514,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."
+heaviness_load,heaviness,-0.41000000000000014,0.95,0.9041192386463773,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."
+anxiety_blockage,anxiety,1.4500000000000002,0.72,0.7313611946783984,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."
+rage_counterforce,rage,1.1100000000000003,0.95,0.9508976113177063,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."
+panic_push,panic,1.2599999999999998,0.7666666666666666,0.7721805647611489,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."
+nostalgia_pull,nostalgia,0.6200000000000001,0.8200000000000001,0.8058177411802386,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."
+resentment_wedge,resentment,0.6099999999999999,0.95,0.9355099887284534,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."
+joy_lift,joy,1.5499999999999998,0.95,0.964438719196249,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."
+sadness_sink,sadness,0.8799999999999999,0.7666666666666666,0.7604859715933167,True,,"Descriptive centered OLS residualization; undefined if insufficient/constant data; can leave [0,1]; not a new coherence score."

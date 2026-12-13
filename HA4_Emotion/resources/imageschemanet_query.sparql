@@ -1,0 +1,9 @@
+PREFIX isnet: <http://www.ontologydesignpatterns.org/ont/is/isnet.owl#>
+SELECT ?frame ?schema WHERE {
+  VALUES ?frame {
+    <https://w3id.org/framester/data/framestercore/Motion>
+    <https://w3id.org/framester/data/framestercore/SelfMotion>
+    <https://w3id.org/framester/data/framestercore/Halt>
+  }
+  ?frame isnet:activates ?schema .
+} ORDER BY ?frame ?schema

@@ -1,0 +1,91 @@
+case_id,source,relation,target,status,preserved_source_count,conflicting_source_count,rationale
+bottled_good,T01_expression,expresses,emotion,covered,1,0,Explained by a preserved source relation.
+bottled_good,T01_person,applies,T01_restraint,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_good,T01_person,experiences,emotion,covered,1,0,Explained by a preserved source relation.
+bottled_good,T01_restraint,occurs_during,T01_meeting,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_good,T01_restraint,suppresses,T01_expression,covered,1,0,Explained by a preserved source relation.
+anger_good,T05_ignored_warning,intensifies,anger,covered,1,0,Explained by a preserved source relation.
+anger_good,T05_outburst,crosses,T05_threshold,covered,1,0,Explained by a preserved source relation.
+anger_good,T05_outburst,expresses,anger,covered,1,0,Explained by a preserved source relation.
+anger_good,T05_person,experiences,anger,covered,1,0,Explained by a preserved source relation.
+anger_good,T05_person,has_control_limit,T05_threshold,covered,1,0,Explained by a preserved source relation.
+flood_good,T18_news,triggers,flood,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+flood_good,T18_person,experiences,joy,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+flood_good,flood,has_emotional_content,joy,covered,1,0,Explained by a preserved source relation.
+flood_good,flood,overwhelms,T18_person,covered,1,0,Explained by a preserved source relation.
+fear_resistance,T04_effort,overcomes,fear,covered,1,0,Explained by a preserved source relation.
+fear_resistance,T04_helper,reduces,fear,covered,1,0,Explained by a preserved source relation.
+fear_resistance,T04_person,completes,T04_speaking,covered,1,0,Explained by a preserved source relation.
+fear_resistance,T04_person,exerts,T04_effort,covered,1,0,Explained by a preserved source relation.
+fear_resistance,T04_person,experiences,fear,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+fear_resistance,fear,hinders,T04_speaking,covered,1,0,Explained by a preserved source relation.
+heaviness_load,T05_carrier,expends,T05_effort,covered,1,0,Explained by a preserved source relation.
+heaviness_load,T05_carrier,experiences,heaviness,covered,1,0,Explained by a preserved source relation.
+heaviness_load,T05_effort,enables,T05_walking,covered,1,0,Explained by a preserved source relation.
+heaviness_load,T05_helper,reduces,heaviness,covered,1,0,Explained by a preserved source relation.
+heaviness_load,T05_helper,talks_to,T05_carrier,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+heaviness_load,heaviness,hinders,T05_walking,covered,1,0,Explained by a preserved source relation.
+anxiety_blockage,T06_person,experiences,anxiety,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+anxiety_blockage,T06_person,wants,T06_goal,covered,1,0,Explained by a preserved source relation.
+anxiety_blockage,T06_step,achieves,T06_goal,covered,1,0,Explained by a preserved source relation.
+anxiety_blockage,T06_wish,motivates,T06_person,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+anxiety_blockage,anxiety,hinders,T06_step,covered,1,0,Explained by a preserved source relation.
+rage_counterforce,T07_person,applies,T07_restraint,covered,1,0,Explained by a preserved source relation.
+rage_counterforce,T07_person,exerts,T07_effort,covered,1,0,Explained by a preserved source relation.
+rage_counterforce,T07_person,experiences,rage,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+rage_counterforce,T07_restraint,overcomes,rage,covered,1,0,Explained by a preserved source relation.
+rage_counterforce,T07_restraint,suppresses,T07_release,covered,1,0,Explained by a preserved source relation.
+rage_counterforce,rage,prompts,T07_release,covered,1,0,Explained by a preserved source relation.
+panic_push,T08_motion,exits,T08_room,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+panic_push,T08_person,experiences,panic,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+panic_push,T08_person,performs,T08_motion,covered,1,0,Explained by a preserved source relation.
+panic_push,T08_resistance,hinders,T08_motion,covered,1,0,Explained by a preserved source relation.
+panic_push,panic,overrides,T08_resistance,covered,1,0,Explained by a preserved source relation.
+panic_push,panic,triggers,T08_motion,covered,1,0,Explained by a preserved source relation.
+nostalgia_pull,T09_motion,toward,T09_origin,covered,1,0,Explained by a preserved source relation.
+nostalgia_pull,T09_person,experiences,nostalgia,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+nostalgia_pull,T09_person,has,T09_rope,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+nostalgia_pull,T09_rope,opposes,T09_motion,covered,1,0,Explained by a preserved source relation.
+nostalgia_pull,nostalgia,influences,T09_person,covered,1,0,Explained by a preserved source relation.
+nostalgia_pull,nostalgia,motivates,T09_motion,covered,1,0,Explained by a preserved source relation.
+resentment_wedge,T10_first,tries_to_preserve,T10_joint,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+resentment_wedge,T10_joint,connects,T10_first,covered,1,0,Explained by a preserved source relation.
+resentment_wedge,T10_joint,connects,T10_second,covered,1,0,Explained by a preserved source relation.
+resentment_wedge,T10_separation,erodes,T10_joint,covered,1,0,Explained by a preserved source relation.
+resentment_wedge,resentment,causes,T10_separation,covered,1,0,Explained by a preserved source relation.
+resentment_wedge,resentment,weakens,T10_joint,covered,1,0,Explained by a preserved source relation.
+joy_lift,T11_end,improves_on,T11_start,covered,1,0,Explained by a preserved source relation.
+joy_lift,T11_motion,leads_to,T11_end,covered,1,0,Explained by a preserved source relation.
+joy_lift,T11_news,brings,joy,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+joy_lift,T11_person,initially_in,T11_start,covered,1,0,Explained by a preserved source relation.
+joy_lift,T11_person,undergoes,T11_motion,covered,1,0,Explained by a preserved source relation.
+joy_lift,joy,triggers,T11_motion,covered,1,0,Explained by a preserved source relation.
+sadness_sink,T12_descent,increases,T12_depth,covered,1,0,Explained by a preserved source relation.
+sadness_sink,T12_gravity,triggers,T12_descent,covered,1,0,Explained by a preserved source relation.
+sadness_sink,T12_person,undergoes,T12_descent,covered,1,0,Explained by a preserved source relation.
+sadness_sink,sadness,envelops,T12_person,covered,1,0,Explained by a preserved source relation.
+sadness_sink,sadness,follows,T12_farewell,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+sadness_sink,sadness,has_intensity,T12_depth,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_bad_mapping,T01_expression,expresses,emotion,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_bad_mapping,T01_person,applies,T01_restraint,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_bad_mapping,T01_person,experiences,emotion,covered,1,0,Explained by a preserved source relation.
+bottled_bad_mapping,T01_restraint,occurs_during,T01_meeting,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_bad_mapping,T01_restraint,suppresses,T01_expression,conflicting,0,1,Referenced by an explicitly conflicting source correspondence.
+fear_bad_mapping,T04_effort,overcomes,fear,conflicting,0,1,Referenced by an explicitly conflicting source correspondence.
+fear_bad_mapping,T04_helper,reduces,fear,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+fear_bad_mapping,T04_person,completes,T04_speaking,covered,1,0,Explained by a preserved source relation.
+fear_bad_mapping,T04_person,exerts,T04_effort,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+fear_bad_mapping,T04_person,experiences,fear,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+fear_bad_mapping,fear,hinders,T04_speaking,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_literal_context,LIT_bottle,contains,LIT_liquid,covered,1,0,Explained by a preserved source relation.
+bottled_literal_context,LIT_bottle,has_part,LIT_opening,covered,1,0,Explained by a preserved source relation.
+bottled_literal_context,LIT_inspection,checks,LIT_stopper,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+bottled_literal_context,LIT_release,releases,LIT_liquid,covered,1,0,Explained by a preserved source relation.
+bottled_literal_context,LIT_stopper,blocks,LIT_release,covered,1,0,Explained by a preserved source relation.
+bottled_literal_context,LIT_stopper,closes,LIT_opening,covered,1,0,Explained by a preserved source relation.
+bottled_literal_context,LIT_technician,seals,LIT_bottle,extended,0,0,No preserved selected source relation explains this target edge. This is not a conflict.
+load_literal,L05_carrier,carries,L05_load,covered,1,0,Explained by a preserved source relation.
+load_literal,L05_carrier,expends,L05_effort,covered,1,0,Explained by a preserved source relation.
+load_literal,L05_effort,enables,L05_walking,covered,1,0,Explained by a preserved source relation.
+load_literal,L05_helper,reduces,L05_load,covered,1,0,Explained by a preserved source relation.
+load_literal,L05_load,hinders,L05_walking,covered,1,0,Explained by a preserved source relation.

@@ -1,0 +1,4 @@
+evidence_id,source,relation,target,annotation_origin,executed_at
+ISN_HALT_BLOCKAGE,https://w3id.org/framester/data/framestercore/Halt,isnet:activates,http://www.ontologydesignpatterns.org/ont/is/isaac_vanilla.owl#BLOCKAGE,sourced,2026-12-13T14:15:27.182797+00:00
+ISN_MOTION_PATH,https://w3id.org/framester/data/framestercore/Motion,isnet:activates,http://www.ontologydesignpatterns.org/ont/is/isaac_vanilla.owl#SOURCE_PATH_GOAL,sourced,2026-12-13T14:15:27.182797+00:00
+ISN_SELF_MOTION_PATH,https://w3id.org/framester/data/framestercore/SelfMotion,isnet:activates,http://www.ontologydesignpatterns.org/ont/is/isaac_vanilla.owl#SOURCE_PATH_GOAL,sourced,2026-12-13T14:15:27.182797+00:00

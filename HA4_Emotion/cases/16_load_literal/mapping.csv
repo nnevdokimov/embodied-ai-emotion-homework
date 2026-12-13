@@ -1,0 +1,6 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note,annotation_origin
+S05_carrier,L05_carrier,Physical role retained in literal context; no cross-domain claim.,3,by removing books,AI-assisted coursework draft,generated literal control,"Identity of role types, not evidence of metaphor comprehension.",generated
+S05_effort,L05_effort,Physical role retained in literal context; no cross-domain claim.,3,by removing books,AI-assisted coursework draft,generated literal control,"Identity of role types, not evidence of metaphor comprehension.",generated
+S05_helper,L05_helper,Physical role retained in literal context; no cross-domain claim.,3,by removing books,AI-assisted coursework draft,generated literal control,"Identity of role types, not evidence of metaphor comprehension.",generated
+S05_load,L05_load,Physical role retained in literal context; no cross-domain claim.,3,by removing books,AI-assisted coursework draft,generated literal control,"Identity of role types, not evidence of metaphor comprehension.",generated
+S05_walking,L05_walking,Physical role retained in literal context; no cross-domain claim.,3,by removing books,AI-assisted coursework draft,generated literal control,"Identity of role types, not evidence of metaphor comprehension.",generated

@@ -1,0 +1,6 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note,annotation_origin
+S12_body,T12_person,Sinking body maps to the experiencer.,2,After the farewell,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S12_fluid,sadness,Surrounding fluid maps to the enveloping feeling.,2,After the farewell,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S12_descent,T12_descent,Descent maps to increasing affective intensity.,2,After the farewell,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S12_depth,T12_depth,"Physical depth maps to intensity, not a measured bodily coordinate.",2,After the farewell,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S12_gravity,T12_gravity,A driving cause maps to the memories explicitly deepening the feeling.,2,After the farewell,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated

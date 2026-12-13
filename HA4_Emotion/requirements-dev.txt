@@ -1,0 +1,2 @@
+# Optional: format Python scripts and notebook code cells consistently.
+black[jupyter]==24.10.0

@@ -1,0 +1,6 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note,annotation_origin
+S05_carrier,T05_carrier,The load carrier maps to the experiencer.,3,After their farewell,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S05_load,heaviness,"Physical burden maps to persistent sadness, not literal mass.",3,After their farewell,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S05_walking,T05_walking,Effortful walking maps to routine activity.,2,After their farewell,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S05_effort,T05_effort,Exertion maps to effort needed for routine tasks.,3,After their farewell,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S05_helper,T05_helper,A person easing the physical load maps to emotional support.,2,After their farewell,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated

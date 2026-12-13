@@ -1,0 +1,6 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note,annotation_origin
+S10_wedge,resentment,Separating cause maps to resentment.,3,despite their attempts to preserve their friendship,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S10_joint,T10_joint,Physical joining maps to friendship.,3,despite their attempts to preserve their friendship,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S10_first,T10_first,One connected participant maps to one colleague.,2,despite their attempts to preserve their friendship,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S10_second,T10_second,The other participant maps to the other colleague.,2,despite their attempts to preserve their friendship,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S10_separation,T10_separation,Physical separation maps to emotional distance.,2,despite their attempts to preserve their friendship,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated

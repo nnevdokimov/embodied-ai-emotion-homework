@@ -1,0 +1,6 @@
+source,relation,target,target_source,target_relation,target_target,status,conflict_type,rationale,context_span,annotator,provenance,annotation_origin
+S04_barrier,blocks,S04_motion,fear,hinders,T04_speaking,preserved,,Both relations inhibit the intended action; roles and negative polarity agree.,at the conference,AI-assisted coursework draft,generated contextual relation judgment,generated
+S04_person,exerts,S04_effort,T04_person,exerts,T04_effort,preserved,,The actor supplies effort in both scenarios.,at the conference,AI-assisted coursework draft,generated contextual relation judgment,generated
+S04_effort,overcomes,S04_barrier,T04_effort,overcomes,fear,preserved,,"The active effort overcomes the resisting factor, not the reverse.",at the conference,AI-assisted coursework draft,generated contextual relation judgment,generated
+S04_helper,reduces,S04_barrier,T04_helper,reduces,fear,preserved,,The helper reduces the resisting factor.,at the conference,AI-assisted coursework draft,generated contextual relation judgment,generated
+S04_person,completes,S04_motion,T04_person,completes,T04_speaking,preserved,,Completion of motion maps to delivery of the presentation.,at the conference,AI-assisted coursework draft,generated contextual relation judgment,generated

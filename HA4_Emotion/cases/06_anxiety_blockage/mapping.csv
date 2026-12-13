@@ -1,0 +1,5 @@
+source_node,target_node,rationale,confidence,context_span,annotator,provenance,decision_note,annotation_origin
+S06_walker,T06_person,Walker maps to the person whose action is blocked.,3,despite her wish to apply,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S06_barrier,anxiety,Obstacle maps to the inhibiting feeling.,3,despite her wish to apply,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S06_step,T06_step,A forward step maps to the prospective submission.,2,despite her wish to apply,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated
+S06_goal,T06_goal,Destination maps to the application goal.,2,despite her wish to apply,AI-assisted coursework draft,generated role correspondence,"A proposed role correspondence, not node identity.",generated

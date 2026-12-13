@@ -1,0 +1,12 @@
+{
+  "endpoint": "https://w3id.org/framester/sparql",
+  "final_url": "http://137.204.94.218/framester2/sparql?query=PREFIX+isnet%3A+%3Chttp%3A%2F%2Fwww.ontologydesignpatterns.org%2Font%2Fis%2Fisnet.owl%23%3E%0ASELECT+%3Fframe+%3Fschema+WHERE+%7B%0A++VALUES+%3Fframe+%7B%0A++++%3Chttps%3A%2F%2Fw3id.org%2Fframester%2Fdata%2Fframestercore%2FMotion%3E%0A++++%3Chttps%3A%2F%2Fw3id.org%2Fframester%2Fdata%2Fframestercore%2FSelfMotion%3E%0A++++%3Chttps%3A%2F%2Fw3id.org%2Fframester%2Fdata%2Fframestercore%2FHalt%3E%0A++%7D%0A++%3Fframe+isnet%3Aactivates+%3Fschema+.%0A%7D+ORDER+BY+%3Fframe+%3Fschema%0A&format=application%2Fsparql-results%2Bjson",
+  "http_status": 200,
+  "executed_at": "2026-12-13T14:15:27.182797+00:00",
+  "query_file": "imageschemanet_query.sparql",
+  "response_file": "imageschemanet_response.json",
+  "response_sha256": "d309a91c1e8a2a0dd556df34713c8427dfd25fef845ea50ac318f5340045c4af",
+  "provenance": "Live ImageSchemaNet isnet:activates triples via the Framester endpoint",
+  "scope": "Physical frame-to-schema links only; not evidence that an emotional expression instantiates that frame.",
+  "binding_count": 3
+}

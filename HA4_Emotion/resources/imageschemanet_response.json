@@ -1,0 +1,6 @@
+
+{ "head": { "link": [], "vars": ["frame", "schema"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "frame": { "type": "uri", "value": "https://w3id.org/framester/data/framestercore/Halt" }	, "schema": { "type": "uri", "value": "http://www.ontologydesignpatterns.org/ont/is/isaac_vanilla.owl#BLOCKAGE" }},
+    { "frame": { "type": "uri", "value": "https://w3id.org/framester/data/framestercore/Motion" }	, "schema": { "type": "uri", "value": "http://www.ontologydesignpatterns.org/ont/is/isaac_vanilla.owl#SOURCE_PATH_GOAL" }},
+    { "frame": { "type": "uri", "value": "https://w3id.org/framester/data/framestercore/SelfMotion" }	, "schema": { "type": "uri", "value": "http://www.ontologydesignpatterns.org/ont/is/isaac_vanilla.owl#SOURCE_PATH_GOAL" }} ] } }

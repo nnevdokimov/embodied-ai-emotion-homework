@@ -1,0 +1,13 @@
+{
+  "source": "wordfreq",
+  "version": "3.1.1",
+  "language": "en",
+  "wordlist": "large",
+  "function": "zipf_frequency(term, 'en', wordlist='large')",
+  "executed_at": "2026-12-13T14:15:26.248917+00:00",
+  "conversion": "log10 frequency per million = Zipf - 3",
+  "source_url": "https://github.com/rspeer/wordfreq",
+  "data_license": "CC BY-SA 4.0",
+  "attribution": "Robyn Speer, wordfreq 3.1.1; see NOTICE_wordfreq.txt.",
+  "sha256": "06ee2ece7e31b8e3f7d43512dcf2d91840f5e4d98e0b978b5ffaf681447974e1"
+}

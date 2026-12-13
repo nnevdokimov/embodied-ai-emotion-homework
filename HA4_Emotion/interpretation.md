@@ -1,0 +1,11 @@
+We extended the Emotion seminar prototype to twelve distinct metaphorical contexts and four controls. Independent review corrected scope and evidence; original results remain archived. Grounding C and specificity S remain linked background fields; neither enters metaphor coherence H.
+
+At weights 0.40, 0.30 and 0.30, anger boiled over scores 1.000, bottled emotions 0.720, and flood of joy 0.583. Our post-review generated comparison judges flood and anger equal in coherence, unlike H: an unmapped boundary and collapsing flood and current into one node lose relations. This qualitative mismatch remains after representation corrections; the comparison is neither preregistered nor independent human evidence.
+
+Reversing bottled roles lowers H to 0.340 while node coverage remains 0.800. Reversing resistance and effort in the fear case similarly lowers H from 0.950 to 0.370 without changing node coverage. Relations therefore expose failures that a node-only baseline misses.
+
+Literal controls reveal a different limitation. Bottled liquid scores 0.914 and physical backpack weight scores 1.000. Structural consistency does not identify metaphor, establish understanding, or validate an emotional interpretation. Across three weight profiles the twelve primary cases retain their ordering, but comparisons involving controls can reverse.
+
+Executed wordfreq diagnostics yield Pearson r of minus 0.141 and Spearman rho of minus 0.033 between H and target-word frequency. The permutation p value is 0.670. This small authored sample cannot establish absence of lexical confounding or training-data leakage.
+
+A live ImageSchemaNet query returned three frame-to-schema links, including Halt to BLOCKAGE and Motion to SOURCE_PATH_GOAL. Their applicability to emotional contexts remains our generated judgment. All graphs and qualitative labels are AI-authored, not independent human gold annotations. Remaining limitations include selected scope, inferred physical details, correlated conceptual families, and semantic decisions supplied before arithmetic rather than learned from independent observations. Scores were recalculated after review using unchanged weight settings. The dataset therefore supports a demonstration only.

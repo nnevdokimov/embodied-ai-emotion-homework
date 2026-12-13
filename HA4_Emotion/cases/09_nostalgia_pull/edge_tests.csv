@@ -1,0 +1,6 @@
+source,relation,target,target_source,target_relation,target_target,status,conflict_type,rationale,context_span,annotator,provenance,annotation_origin
+S09_magnet,attracts,S09_object,nostalgia,influences,T09_person,preserved,,Attraction and nostalgia influence the affected participant.,despite her plans to stay away,AI-assisted coursework draft,generated contextual relation judgment,generated
+S09_magnet,drives,S09_motion,nostalgia,motivates,T09_motion,preserved,,Both supply motivation for the prospective movement.,despite her plans to stay away,AI-assisted coursework draft,generated contextual relation judgment,generated
+S09_motion,toward,S09_origin,T09_motion,toward,T09_origin,preserved,,The same goal-oriented relation is preserved.,despite her plans to stay away,AI-assisted coursework draft,generated contextual relation judgment,generated
+S09_rope,opposes,S09_motion,T09_rope,opposes,T09_motion,preserved,,The opposing plan constrains the prospective return.,despite her plans to stay away,AI-assisted coursework draft,generated contextual relation judgment,generated
+S09_magnet,overcomes,S09_rope,,,,uncovered,,"The source overcomes its restraint, but the sentence does not settle whether she returns.",despite her plans to stay away,AI-assisted coursework draft,generated contextual relation judgment,generated

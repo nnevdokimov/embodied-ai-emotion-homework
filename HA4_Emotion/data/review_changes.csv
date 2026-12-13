@@ -1,0 +1,8 @@
+case_id,kind,before,after,reason
+fear_resistance,exclude_arbitrary_source_detail,S04_barrier made_of S04_steel,excluded from primary graph,Steel is not intrinsic to the blocking relation or licensed by the context.
+heaviness_load,exclude_arbitrary_source_detail,S05_load has_mass S05_mass,excluded from primary graph,Absolute mass is not required for the selected load-impedes-activity transfer.
+nostalgia_pull,exclude_arbitrary_source_detail,S09_object made_of S09_metal,excluded from primary graph,"Material is an arbitrary physical attribute, not a directional attraction relation."
+resentment_wedge,exclude_arbitrary_source_detail,S10_wedge made_of S10_wood,excluded from primary graph,Wood is not intrinsic to separating a connection or licensed by the context.
+rage_counterforce,replace_irrelevant_property,impulse has_energy energy,person exerts effort; mapped to contextual effort,Encode active counterforce rather than a physical-property omission.
+joy_lift,encode_missing_core_relation,two absolute above-ground relations; central comparison absent,end higher_than start; lift causes motion; comparative target relation,Represent UP-DOWN and lifting explicitly instead of encoding direction only in labels.
+anger_good,narrow_causal_claim,ignored warning triggers anger,ignored warning intensifies existing anger (inferred),Boiled over when does not establish the onset of anger.

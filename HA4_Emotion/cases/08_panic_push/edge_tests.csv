@@ -1,0 +1,7 @@
+source,relation,target,target_source,target_relation,target_target,status,conflict_type,rationale,context_span,annotator,provenance,annotation_origin
+S08_pusher,exerts,S08_force,,,,uncovered,,Both endpoints map to panic; the target has no panic-exerts-panic self-edge.,despite his intention to stay,AI-assisted coursework draft,generated contextual relation judgment,generated
+S08_force,propels,S08_motion,panic,triggers,T08_motion,preserved,,Propulsion and panic both initiate the action.,despite his intention to stay,AI-assisted coursework draft,generated contextual relation judgment,generated
+S08_person,undergoes,S08_motion,T08_person,performs,T08_motion,preserved,,The affected person performs the resulting action.,despite his intention to stay,AI-assisted coursework draft,generated contextual relation judgment,generated
+S08_motion,crosses,S08_wall,,,,omitted,,The physical boundary is not given a distinct mapped target node.,despite his intention to stay,AI-assisted coursework draft,generated contextual relation judgment,generated
+S08_force,overcomes,S08_resistance,panic,overrides,T08_resistance,preserved,,The active cause overrides the resisting factor.,despite his intention to stay,AI-assisted coursework draft,generated contextual relation judgment,generated
+S08_resistance,opposes,S08_motion,T08_resistance,hinders,T08_motion,preserved,,"The prior intention supplies resistance, not an enabling force.",despite his intention to stay,AI-assisted coursework draft,generated contextual relation judgment,generated

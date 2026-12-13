@@ -1,0 +1,6 @@
+source,relation,target,target_source,target_relation,target_target,status,conflict_type,rationale,context_span,annotator,provenance,annotation_origin
+S05_load,hinders,S05_walking,L05_load,hinders,L05_walking,preserved,,The same directed physical relation is present in the literal target.,by removing books,AI-assisted coursework draft,generated literal control,generated
+S05_carrier,carries,S05_load,L05_carrier,carries,L05_load,preserved,,The same directed physical relation is present in the literal target.,by removing books,AI-assisted coursework draft,generated literal control,generated
+S05_carrier,expends,S05_effort,L05_carrier,expends,L05_effort,preserved,,The same directed physical relation is present in the literal target.,by removing books,AI-assisted coursework draft,generated literal control,generated
+S05_effort,enables,S05_walking,L05_effort,enables,L05_walking,preserved,,The same directed physical relation is present in the literal target.,by removing books,AI-assisted coursework draft,generated literal control,generated
+S05_helper,reduces,S05_load,L05_helper,reduces,L05_load,preserved,,The same directed physical relation is present in the literal target.,by removing books,AI-assisted coursework draft,generated literal control,generated

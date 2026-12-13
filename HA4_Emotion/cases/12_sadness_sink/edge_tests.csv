@@ -1,0 +1,7 @@
+source,relation,target,target_source,target_relation,target_target,status,conflict_type,rationale,context_span,annotator,provenance,annotation_origin
+S12_body,undergoes,S12_descent,T12_person,undergoes,T12_descent,preserved,,The affected participant undergoes a change.,After the farewell,AI-assisted coursework draft,generated contextual relation judgment,generated
+S12_descent,increases,S12_depth,T12_descent,increases,T12_depth,preserved,,Change increases the scalar dimension in each domain.,After the farewell,AI-assisted coursework draft,generated contextual relation judgment,generated
+S12_fluid,contains,S12_body,sadness,envelops,T12_person,preserved,,Being surrounded maps to an enveloping affective state.,After the farewell,AI-assisted coursework draft,generated contextual relation judgment,generated
+S12_body,crosses,S12_surface,,,,omitted,,No explicit emotional threshold node is in the frozen compact target.,After the farewell,AI-assisted coursework draft,generated contextual relation judgment,generated
+S12_gravity,drives,S12_descent,T12_gravity,triggers,T12_descent,preserved,,Both causes drive the change; the causal emotional relation is explicit in the second clause.,After the farewell,AI-assisted coursework draft,generated contextual relation judgment,generated
+S12_surface,bounds,S12_fluid,,,,omitted,,The physical surface has no separately mapped target.,After the farewell,AI-assisted coursework draft,generated contextual relation judgment,generated

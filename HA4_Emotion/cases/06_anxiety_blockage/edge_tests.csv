@@ -1,0 +1,6 @@
+source,relation,target,target_source,target_relation,target_target,status,conflict_type,rationale,context_span,annotator,provenance,annotation_origin
+S06_barrier,blocks,S06_step,anxiety,hinders,T06_step,preserved,,Both relations impede the intended action.,despite her wish to apply,AI-assisted coursework draft,generated contextual relation judgment,generated
+S06_walker,wants,S06_goal,T06_person,wants,T06_goal,preserved,,The actor has a desired endpoint.,despite her wish to apply,AI-assisted coursework draft,generated contextual relation judgment,generated
+S06_step,reaches,S06_goal,T06_step,achieves,T06_goal,preserved,,"This is a conditional action-to-goal relation, not evidence that she submitted.",despite her wish to apply,AI-assisted coursework draft,generated contextual relation judgment,generated
+S06_route,supports,S06_step,,,,omitted,,No route node is mapped: detailed stages are absent from the sentence.,despite her wish to apply,AI-assisted coursework draft,generated contextual relation judgment,generated
+S06_walker,follows,S06_route,,,,omitted,,No following-a-route claim is licensed without a target route.,despite her wish to apply,AI-assisted coursework draft,generated contextual relation judgment,generated

@@ -260,8 +260,23 @@ def evaluate(case, base=BASE):
     return score, audit, target_audit
 
 
-def run(base=BASE, output=None, custom_weights=None):
-    config = json.loads((base / "cases.json").read_text())
+def load_cases(base=BASE, *, reviewed=False):
+    """Keep the original selection as the default. Only input paths may differ."""
+    cases = json.loads((base / "cases.json").read_text())["cases"]
+    if reviewed:
+        changes = json.loads((base / "sensitivity/overrides.json").read_text())
+        if set(changes) - {case["id"] for case in cases}:
+            raise ValueError("Unknown case in the graph sensitivity analysis.")
+        for case in cases:
+            paths = changes.get(case["id"], {})
+            if set(paths) - {"source_graph", "target_graph", "mapping", "edge_tests"}:
+                raise ValueError("A graph variant cannot change case metadata.")
+            case.update(paths)
+    return cases
+
+
+def run(base=BASE, output=None, custom_weights=None, *, reviewed=False, quiet=False):
+    cases = load_cases(base, reviewed=reviewed)
     profiles = read_csv(base / "weights.csv")
     if custom_weights is not None:
         profiles.append(
@@ -277,7 +292,7 @@ def run(base=BASE, output=None, custom_weights=None):
     scores, audits, targets, sensitivity = [], [], [], []
 
     # Evaluate each case once, then apply all requested weight profiles.
-    for case in config["cases"]:
+    for case in cases:
         score, audit, target = evaluate(case, base)
         scores.append(score)
         audits.extend(audit)
@@ -300,6 +315,8 @@ def run(base=BASE, output=None, custom_weights=None):
 
     # Export both summary scores and the complete edge-level evidence.
     output = Path(output) if output else base / "results"
+    if reviewed:
+        output = output / "reviewed"
     for name, rows in [
         ("scores", scores),
         ("edge_evaluation", audits),
@@ -320,6 +337,8 @@ def run(base=BASE, output=None, custom_weights=None):
         )
         + "\n"
     )
+    if quiet:
+        return scores, sensitivity
     for r in scores:
         display_profile = "custom" if custom_weights is not None else "balanced"
         h = next(
@@ -341,5 +360,8 @@ if __name__ == "__main__":
         "--weights", nargs=3, type=float, metavar=("ALPHA", "BETA", "GAMMA")
     )
     parser.add_argument("--output-dir", type=Path)
+    parser.add_argument(
+        "--reviewed", action="store_true", help="Run the separate graph sensitivity analysis."
+    )
     args = parser.parse_args()
-    run(output=args.output_dir, custom_weights=args.weights)
+    run(output=args.output_dir, custom_weights=args.weights, reviewed=args.reviewed)

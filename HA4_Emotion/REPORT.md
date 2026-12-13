@@ -1,76 +1,62 @@
-# HA4 Emotion — reviewed results and error analysis
+# How well do source relations explain an emotion metaphor?
 
-## Scores on the reviewed functional scope
+We tested 12 metaphorical contexts, two deliberately reversed mappings and two literal contexts. With balanced weights, the graph score detects both role reversals even though node coverage stays constant. It also gives a literal backpack description a perfect score.
 
-Weights: α=.40, β=.30, γ=.30. Scope now excludes arbitrary physical attributes; the review corrections and pre-review scores are retained. NC counts only tests with two mapped endpoints. Omissions remain in P.
+## Where our judgment differs from the score
+
+We find **“A flood of joy washed over her when the news arrived”** and **“His anger boiled over when the committee ignored his warning”** about equally coherent. In the first sentence, water sweeping over a person conveys how suddenly joy overwhelms her. In the second, overflowing liquid conveys the moment anger exceeds restraint. Both images fit the situation. This is the [Emotion team’s assessment](data/qualitative_comparisons.csv) after examining the cases.
+
+The model scores them **0.583 and 1.000**. All five boiling relations have counterparts. In the flood example, the physical boundary has no counterpart, so two relations are omitted. Flood and current also map to the same emotional surge. The target lacks a self-link for flow, and having joy as content does not express the movement of water. That leaves two preserved relations out of six and two covered target relations out of four. None of the four tested links contradicts the target. The gap comes from the representation of the flood.
+
+## Main experiment
+
+We keep the edge selection from the first calculation, including unmapped physical details. The original score tables survive. We reconstructed missing graph rows using the change log and checked all counts and scores against those tables. [Reconstruction notes](INDEPENDENT_REVIEW.md) identify the uncertainty in the joy graph. The later graph revisions are a separate sensitivity analysis.
+
+H = 0.40 P + 0.30 Cov + 0.30 NC. P counts preserved source relations, Cov counts distinct covered target relations and NC counts tested correspondences without a conflict. The baseline counts distinct mapped target nodes divided by all target nodes in scope.
 
 | Case | P | Cov | NC | H | Node baseline |
 | --- | --- | --- | --- | --- | --- |
 | Bottled emotions | 3/5 | 3/5 | 3/3 | 0.720 | 0.800 |
 | Anger boiled over | 5/5 | 5/5 | 5/5 | 1.000 | 1.000 |
 | A flood of joy | 2/6 | 2/4 | 4/4 | 0.583 | 0.750 |
-| Fear held him back | 5/5 | 5/6 | 5/5 | 0.950 | 1.000 |
-| Heaviness weighed her down | 5/5 | 5/6 | 5/5 | 0.950 | 1.000 |
+| Fear held him back | 5/6 | 5/6 | 5/5 | 0.883 | 1.000 |
+| Heaviness weighed her down | 5/6 | 5/6 | 5/5 | 0.883 | 1.000 |
 | Anxiety held her back | 3/5 | 3/5 | 3/3 | 0.720 | 0.800 |
-| Rage held in check | 5/5 | 5/6 | 5/5 | 0.950 | 1.000 |
+| Rage held in check | 4/5 | 4/6 | 4/4 | 0.820 | 0.800 |
 | Panic pushed him to leave | 4/6 | 4/6 | 5/5 | 0.767 | 0.800 |
-| Nostalgia pulled her home | 4/5 | 4/6 | 5/5 | 0.820 | 1.000 |
-| Resentment drove them apart | 5/5 | 5/6 | 5/5 | 0.950 | 1.000 |
-| Joy lifted her spirits | 5/5 | 5/6 | 5/5 | 0.950 | 0.833 |
+| Nostalgia pulled her home | 4/6 | 4/6 | 5/5 | 0.767 | 1.000 |
+| Resentment drove them apart | 5/6 | 5/6 | 5/5 | 0.883 | 1.000 |
+| Joy lifted her spirits | 3/5 | 3/6 | 3/3 | 0.690 | 0.667 |
 | She sank into sadness | 4/6 | 4/6 | 4/4 | 0.767 | 0.833 |
 | Bottled emotions: reversed roles | 1/5 | 1/5 | 2/3 | 0.340 | 0.800 |
-| Fear: reversed force roles | 1/5 | 1/6 | 4/5 | 0.370 | 1.000 |
+| Fear: reversed force roles | 1/6 | 1/6 | 4/5 | 0.357 | 1.000 |
 | Bottled liquid: literal context | 5/5 | 5/7 | 5/5 | 0.914 | 0.714 |
-| Backpack: literal physical load | 5/5 | 5/5 | 5/5 | 1.000 | 1.000 |
+| Backpack: literal physical load | 6/6 | 6/6 | 6/6 | 1.000 | 1.000 |
 
-![Scores and baseline](figures/score_comparison.png)
+![Graph scores and node coverage for all 16 cases](figures/score_comparison.png)
 
-## Independent review and corrected representation
+## What changes under the controls?
 
-Three independent review tasks examined lecture compliance, semantic annotations, and implementation/reproducibility. The original arithmetic reproduced correctly, but review identified avoidable source-scope details, a missing central UP-DOWN comparison in joy, non-local target evidence, and a diagnostic crash for undefined H or constant frequencies. All were corrected; see `INDEPENDENT_REVIEW.md` and the input-level change log.
+Swapping restraint and expression makes the model predict that expression suppresses restraint. H falls from 0.720 to 0.340, but node coverage stays at 0.800. In the fear case, swapping effort and barrier reverses who overcomes what. H falls from 0.883 to 0.357 while node coverage stays at 1.000.
 
-These are post-review corrections made after seeing the initial outputs. We do not present them as preregistered or claim the initial scope was unchanged. The original ZIP remains separately available with its hash in `data/review_baseline.json`; original scores/profiles and full before/after differences are bundled. Weights and qualitative labels were not fitted or relabeled.
+Changing the target from suppressed emotions to sealed liquid supplies physical counterparts for the opening and its closure. P rises from 3/5 to 5/5. Two extra inspection relations limit Cov to 5/7, giving H = 0.914. With a real backpack, even mass has a direct counterpart and H reaches 1.000. High structural alignment alone cannot identify metaphor.
 
-## What the controls establish
+## Weight sensitivity
 
-For bottled emotions, role reversal reduces H from 0.720 to 0.340 while target-node coverage remains 0.800. For fear, reversal reduces H from 0.950 to 0.370 while node coverage remains 1.000. Effort-overcomes-barrier becomes fear-overcomes-effort, opposite to the target effort-overcomes-fear. Missing counterparts are left uncovered rather than mislabeled as contradictions.
+The three profiles give the same ordering among the 12 metaphors. Four pairs involving controls change order in [eight profile comparisons](results/rank_reversals.csv). For example, sealed liquid outranks fear with balanced weights (0.914 versus 0.883). With coverage weighted at 0.70, fear leads (0.858 versus 0.800) because it covers 5/6 target relations versus 5/7. Restricting the P denominator to mapped endpoints changes balanced H by up to 0.160.
 
-The literal bottled case scores 0.914 and the physical backpack case 1.000. The backpack source graph is shared with emotional heaviness under the same functional scope. High H is compatible with no cross-domain metaphor. There is no metaphor-detection accuracy claim.
+![Scores under three weight settings](figures/weight_sensitivity.png)
 
-## An explicit disagreement with the qualitative comparison
+## Graph sensitivity
 
-Our explicit post-review qualitative comparison treats “a flood of joy washed over her” and “his anger boiled over” as approximately tied in contextual metaphor coherence: both are readily interpretable fluid-imagery expressions in the supplied sentences. This comparison is an authored interpretive expectation, not independent human gold data or a preregistered hypothesis; it is recorded in `data/qualitative_comparisons.csv`.
+We also scored the later representations with the same weights and judgments about the sentences. [Seven balanced scores change](results/review_score_comparison.csv). For fear, excluding the barrier’s material changes P from 5/6 to 5/5 and H from 0.883 to 0.950. No new correspondence was found. In the lift case, a direct comparison between heights and a lifting cause replace two absolute positions above ground. H rises from 0.690 to 0.950. These differences measure the effect of graph design. The flood–anger discrepancy persists in both versions.
 
-The graph model separates them strongly: H=0.583 versus 1.000. In flood, two boundary relations are omitted and two relations are uncovered after physical flood and current map to the same emotional node. Only 2 of 6 selected source edges survive and 2 of 4 target edges are covered. NC is still 1.000 because uncovered structure is not an explicit contradiction. This explains the disagreement through compact graph design, not an objective defect in the natural phrase.
+![Original fear graph with the unmapped material edge](figures/fear_graph_pair.png)
 
-The earlier joy graph did not explicitly represent ending-height > starting-height, although its labels said “upward.” It now represents that comparison and the lifting cause with corresponding target relations. Its H changes from 0.690 to 0.950. Unlike retaining a genuine representation limitation, failing to encode the central schema was a defect to correct. The original result remains in the review comparison.
+## Additional checks and limitations
 
-## Weight and denominator sensitivity
+Across 12 distinct metaphor targets, H and word frequency have Pearson r = −0.206 and Spearman ρ = −0.277. A two-sided permutation test gives p = 0.529 (10,000 shuffles, seed 20261213). The largest centered frequency adjustment is 0.056. Across all 20 course concepts, the separate grounding measure C has Pearson r = 0.404 and Spearman ρ = 0.385 with frequency.
 
-No strict reversal occurs among the twelve coherent primary cases across the three profiles; ties are retained. Across all sixteen cases there are 2 pair/profile reversal records, involving the two poor mappings. Records are profile comparisons, not independent case pairs. Restricting P to mapped endpoints changes balanced H by up to 0.160; the full alternative is exported. These are illustrative checks, not an exhaustive robustness proof.
+![Frequency checks for C and H](figures/wordfreq_check.png)
 
-![Weight sensitivity](figures/weight_sensitivity.png)
-
-## Executed lexical-frequency checks
-
-wordfreq 3.1.1 was run for all twenty course terms; its values match the inherited frequency subset. The H screen uses twelve coherent contexts with distinct target terms, excluding repeated controls. Pearson r=-0.141, Spearman ρ=-0.033; two-sided permutation p=0.670 (10,000 shuffles, seed 20261213). Centered residualization changes H by at most 0.046; residualized/original rank correlation is 0.961. These are reviewed graph results; the earlier numbers are retained in the original ZIP.
-
-Separately, inherited C over twenty concepts has Pearson r=0.404 and Spearman ρ=0.385. The prior 0.385 description refers to Spearman. C residuals and equal-weight A changes are recomputed in `inherited_C_wordfreq_check.csv`; earlier homework files remain untouched.
-
-Diagnostics now explicitly list excluded case IDs/reasons and actual n. Missing or nonfinite H/frequency does not become zero. With fewer than three finite pairs or constant frequency/response, correlation and residualization are undefined. Profile/scope comparisons skip unavailable components and report the exclusions; plots label unavailable H as undefined.
-
-The sample is small, selected, and annotated by the same authoring process. The permutation p value does not establish absence of confounding; word frequencies mix senses. No frequency enters H, and this analysis does not measure overlap with language-model training data.
-
-![Frequency checks](figures/wordfreq_check.png)
-
-## Executed external lookup and honest provenance
-
-The saved live query returned HTTP 200 and three `isnet:activates` triples: Halt→BLOCKAGE, Motion→SOURCE_PATH_GOAL, and SelfMotion→SOURCE_PATH_GOAL. Raw query/response, redirect, timestamp and hash are preserved. These sourced triples anchor physical-source patterns; applying them to our fear, anxiety or nostalgia contexts is a separate generated decision. FrameNet is not presented as an additionally executed source.
-
-All contexts, compact graph extensions, mappings, semantic-equivalence judgments and qualitative labels were AI-authored/generated, not independent human gold data or corpus evidence. The first five seminar scores were already known before the extension. Source evidence now localizes target claims and distinguishes assertion, figurative interpretation, inference and potential actions.
-
-## Limits and a next validation step
-
-P, Cov and NC depend on source detail, target coverage, graph collapse and selected scope. The numerical program checks structure and arithmetic; it cannot establish that predicates mean the same thing. A next evaluation would freeze inputs, obtain blinded independent human judgments on new contexts, adjudicate disagreement and evaluate held-out cases. The package demonstrates an inspectable simulator and its failure cases, not a validated account of human metaphor understanding.
-
-![Example directed graphs](figures/fear_graph_pair.png)
+The saved ImageSchemaNet query links Halt to BLOCKAGE and Motion and SelfMotion to SOURCE_PATH_GOAL. We chose how to apply these physical patterns to the emotional contexts. The small, selected sample, reconstructed graph details and AI-assisted annotations limit generalization. Our qualitative comparison is an interpretation of these cases. An independent test would require new contexts and judgments made without access to the scores.

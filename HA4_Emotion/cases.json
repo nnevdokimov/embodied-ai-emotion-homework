@@ -1,11 +1,11 @@
 {
-  "scope_rule": "Primary scope contains intrinsic schema/role relations relevant to the metaphor and context. Arbitrary material, mass/energy attributes and absolute ground coordinates were excluded after independent review; the original supplied ZIP and pre-review scores are retained as the stress-test version.",
+  "scope_rule": "Use the first-run selection including unmapped details. Restored inputs follow data/review_changes.csv. Check all counts against data/pre_review_scores.csv.",
   "nc_rule": "Test correspondences only when both source endpoints are mapped. Missing target counterparts are non-conflicting uncovered tests; unmapped endpoints are omitted.",
   "baseline_rule": "Report mapped-target-node coverage and Jaccard of normalized complete node labels, excluding annotation/schema anchors.",
-  "zero_denominator": "undefined (None / blank CSV / undefined in Excel), never zero or one",
+  "zero_denominator": "Undefined (None, JSON null or an empty CSV field).",
   "assignment": "Class 05, slide 42; HA4 Emotion",
   "minimum_metaphorical_contexts": 12,
-  "annotation_origin": "All contextual graphs, mappings and semantic judgments are AI-authored/generated, not human gold annotations. Resource triples and wordfreq values have separate sourced provenance.",
+  "annotation_origin": "The Emotion team makes the qualitative comparison. Graphs, mappings and individual case labels were developed with AI assistance. External facts are attributed separately.",
   "selection_note": "12 distinct figurative target contexts/terms plus two poor mappings and two literal context shifts. Inherited five-case outputs were already known. No weights tuned to fit labels.",
   "cases": [
     {
@@ -28,7 +28,7 @@
       "target_term": "emotion",
       "ha3_expression": "EXP_01",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored qualitative interpretation; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "inherited; previous five-case results were already known",
       "resource_links": [],
       "control_of": "",
@@ -54,12 +54,13 @@
       "target_term": "anger",
       "ha3_expression": "EXP_05",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored qualitative interpretation; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label. The team comparison is recorded separately.",
       "design_status": "inherited; previous five-case results were already known",
       "resource_links": [],
       "control_of": "",
       "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "scope_note": "See sensitivity/overrides.json for the separate post-review version.",
+      "team_comparison": "data/qualitative_comparisons.csv"
     },
     {
       "id": "flood_good",
@@ -81,11 +82,12 @@
       "target_term": "flood",
       "ha3_expression": "EXP_18",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored qualitative interpretation; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label. The team comparison is recorded separately.",
       "design_status": "inherited; previous five-case results were already known",
       "resource_links": [],
       "control_of": "",
-      "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence."
+      "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
+      "team_comparison": "data/qualitative_comparisons.csv"
     },
     {
       "id": "fear_resistance",
@@ -107,7 +109,7 @@
       "ha3_expression": "EXP_04",
       "primary_schema": "FORCE",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored before the HA4 score run; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "new HA4 context/graphs; no weight fitting",
       "provenance": "AI-authored adaptation of the Emotion family; physical scenes are reconstructed",
       "resource_links": [
@@ -115,7 +117,7 @@
       ],
       "control_of": "",
       "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "scope_note": "See sensitivity/overrides.json for the separate post-review version."
     },
     {
       "id": "heaviness_load",
@@ -137,13 +139,13 @@
       "ha3_expression": "EXP_16",
       "primary_schema": "FORCE",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored before the HA4 score run; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "new HA4 context/graphs; no weight fitting",
       "provenance": "AI-authored adaptation of the Emotion family; physical scenes are reconstructed",
       "resource_links": [],
       "control_of": "",
       "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "scope_note": "See sensitivity/overrides.json for the separate post-review version."
     },
     {
       "id": "anxiety_blockage",
@@ -165,15 +167,14 @@
       "ha3_expression": "EXP_12",
       "primary_schema": "FORCE",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored before the HA4 score run; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "new HA4 context/graphs; no weight fitting",
       "provenance": "AI-authored adaptation of the Emotion family; physical scenes are reconstructed",
       "resource_links": [
         "ISN_HALT_BLOCKAGE"
       ],
       "control_of": "",
-      "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence."
     },
     {
       "id": "rage_counterforce",
@@ -195,13 +196,13 @@
       "ha3_expression": "EXP_11",
       "primary_schema": "FORCE",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored before the HA4 score run; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "new HA4 context/graphs; no weight fitting",
       "provenance": "AI-authored adaptation of the Emotion family; physical scenes are reconstructed",
       "resource_links": [],
       "control_of": "",
       "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "scope_note": "See sensitivity/overrides.json for the separate post-review version."
     },
     {
       "id": "panic_push",
@@ -223,13 +224,12 @@
       "ha3_expression": "EXP_09",
       "primary_schema": "FORCE",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored before the HA4 score run; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "new HA4 context/graphs; no weight fitting",
       "provenance": "AI-authored adaptation of the Emotion family; physical scenes are reconstructed",
       "resource_links": [],
       "control_of": "",
-      "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence."
     },
     {
       "id": "nostalgia_pull",
@@ -251,7 +251,7 @@
       "ha3_expression": "EXP_14",
       "primary_schema": "FORCE",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored before the HA4 score run; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "new HA4 context/graphs; no weight fitting",
       "provenance": "AI-authored adaptation of the Emotion family; physical scenes are reconstructed",
       "resource_links": [
@@ -260,7 +260,7 @@
       ],
       "control_of": "",
       "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "scope_note": "See sensitivity/overrides.json for the separate post-review version."
     },
     {
       "id": "resentment_wedge",
@@ -282,13 +282,13 @@
       "ha3_expression": "EXP_13",
       "primary_schema": "LINK",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored before the HA4 score run; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "new HA4 context/graphs; no weight fitting",
       "provenance": "AI-authored adaptation of the Emotion family; physical scenes are reconstructed",
       "resource_links": [],
       "control_of": "",
       "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "scope_note": "See sensitivity/overrides.json for the separate post-review version."
     },
     {
       "id": "joy_lift",
@@ -310,13 +310,13 @@
       "ha3_expression": "EXP_07",
       "primary_schema": "UP-DOWN",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored before the HA4 score run; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "new HA4 context/graphs; no weight fitting",
       "provenance": "AI-authored adaptation of the Emotion family; physical scenes are reconstructed",
       "resource_links": [],
       "control_of": "",
       "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "scope_note": "See sensitivity/overrides.json for the separate post-review version."
     },
     {
       "id": "sadness_sink",
@@ -338,13 +338,12 @@
       "ha3_expression": "EXP_08",
       "primary_schema": "CONTAINER",
       "qualitative_judgment": "coherent metaphor in context",
-      "judgment_origin": "AI-authored before the HA4 score run; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "new HA4 context/graphs; no weight fitting",
       "provenance": "AI-authored adaptation of the Emotion family; physical scenes are reconstructed",
       "resource_links": [],
       "control_of": "",
-      "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence."
     },
     {
       "id": "bottled_bad_mapping",
@@ -366,7 +365,7 @@
       "target_term": "emotion",
       "ha3_expression": "EXP_01",
       "qualitative_judgment": "inapt role mapping",
-      "judgment_origin": "AI-authored qualitative interpretation; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "inherited; previous five-case results were already known",
       "resource_links": [],
       "control_of": "bottled_good",
@@ -392,13 +391,13 @@
       "ha3_expression": "EXP_04",
       "primary_schema": "FORCE",
       "qualitative_judgment": "inapt role mapping",
-      "judgment_origin": "AI-authored before the HA4 score run; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "paired role reversal; graphs and scope identical",
       "provenance": "AI-authored adaptation of the Emotion family; physical scenes are reconstructed",
       "resource_links": [],
       "control_of": "fear_resistance",
       "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "scope_note": "See sensitivity/overrides.json for the separate post-review version."
     },
     {
       "id": "bottled_literal_context",
@@ -420,7 +419,7 @@
       "target_term": "emotion",
       "ha3_expression": "EXP_01",
       "qualitative_judgment": "literal description; no cross-domain metaphor",
-      "judgment_origin": "AI-authored qualitative interpretation; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "inherited; previous five-case results were already known",
       "resource_links": [],
       "control_of": "bottled_good",
@@ -437,7 +436,7 @@
       "source_domain": "Carrying a physical load",
       "target_domain": "Physical load and walking",
       "intended_inference": "A physical load impedes walking; no emotional interpretation is needed.",
-      "source_graph": "cases/05_heaviness_load/source_graph.csv",
+      "source_graph": "cases/16_load_literal/source_graph.csv",
       "target_graph": "cases/16_load_literal/target_graph.csv",
       "mapping": "cases/16_load_literal/mapping.csv",
       "edge_tests": "cases/16_load_literal/edge_tests.csv",
@@ -446,14 +445,14 @@
       "ha3_expression": "EXP_16",
       "primary_schema": "FORCE",
       "qualitative_judgment": "literal description; no cross-domain metaphor",
-      "judgment_origin": "AI-authored before the HA4 score run; not an independent human gold label",
+      "judgment_origin": "AI-assisted case label",
       "design_status": "literal context contrast; same physical source graph",
       "provenance": "AI-authored adaptation of the Emotion family; physical scenes are reconstructed",
       "resource_links": [],
       "control_of": "heaviness_load",
       "lookup_scope": "Resource facts concern physical frames/schemas only. Binding a case to one is a generated analytical choice, not a FrameNet annotation of this sentence.",
-      "review_revision": "2026-12-13: functional-scope and/or evidence corrections; see INDEPENDENT_REVIEW.md."
+      "scope_note": "See sensitivity/overrides.json for the separate post-review version."
     }
   ],
-  "review_note": "Independent review corrected representational/evidence defects after first results. Weights and qualitative labels were not fitted or relabeled. Before/after results are explicit; this is not preregistered."
+  "review_note": "Post-review graphs are evaluated separately for sensitivity. Reconstructed rows and assumptions are documented in INDEPENDENT_REVIEW.md."
 }

@@ -76,6 +76,24 @@ def diagnostics(base=BASE, output=None):
     output = Path(output) if output else base / "results"
     scores, sensitivity = run(base, output)
 
+    # Apply the same scoring rules to the post-review graphs in a separate folder.
+    _, reviewed = run(base, output, reviewed=True, quiet=True)
+    reviewed_h = {r["case_id"]: r["H"] for r in reviewed if r["profile"] == "balanced"}
+    comparison = []
+    for r in sensitivity:
+        if r["profile"] != "balanced":
+            continue
+        initial, alternative = r["H"], reviewed_h[r["case_id"]]
+        comparison.append(
+            dict(
+                case_id=r["case_id"],
+                before_H=initial,
+                reviewed_H=alternative,
+                delta=None if None in (initial, alternative) else alternative - initial,
+            )
+        )
+    write_csv(output / "review_score_comparison.csv", comparison)
+
     # 1. Select finite H/frequency pairs; record all excluded observations.
     h = {(r["case_id"], r["profile"]): r["H"] for r in sensitivity}
     freq = {
@@ -380,14 +398,16 @@ def draw_figures(base=BASE):
         yticklabels=labels,
         xlim=(0, 1.14),
         xlabel="Score on the declared compact graph",
-        title="Relation-sensitive score and relation-blind baseline",
+        title="First-run graph scores and node coverage",
     )
     ax.invert_yaxis()
     fig.legend(loc="lower center", bbox_to_anchor=(0.66, 0.005), ncol=2)
     ax.spines[["top", "right"]].set_visible(False)
     fig.tight_layout(rect=(0, 0.05, 1, 1))
     fig.savefig(dest / "score_comparison.png", dpi=160)
-    fig.savefig(dest / "score_comparison.svg", metadata={"Date": None})
+    svg = dest / "score_comparison.svg"
+    fig.savefig(svg, metadata={"Date": None})
+    svg.write_text("".join(line.rstrip() + "\n" for line in svg.read_text().splitlines()))
     plt.close(fig)
 
     profiles = ["balanced", "preservation_heavy", "coverage_heavy"]
@@ -410,7 +430,7 @@ def draw_figures(base=BASE):
         xticks=range(3),
         xticklabels=[".40 / .30 / .30", ".70 / .15 / .15", ".15 / .70 / .15"],
         xlabel="Weights for P / Cov / NC",
-        title="Weight sensitivity: retain all cases and controls",
+        title="Weight sensitivity with the original edge selection",
     )
     fig.colorbar(image, ax=ax, label="H", shrink=0.65)
     fig.tight_layout()
@@ -449,7 +469,7 @@ def draw_figures(base=BASE):
                 ax.annotate(
                     t,
                     (a, b),
-                    xytext=(4, 5 if i % 2 else -12),
+                    xytext=(4, {"panic": 15, "flood": 6}.get(t, 6 if i % 2 else -12)),
                     textcoords="offset points",
                     fontsize=8,
                 )
@@ -550,8 +570,11 @@ def draw_figures(base=BASE):
             )
         ax.set(xlim=(-1.6, 1.9), ylim=(-1.5, 1.3), title=title, aspect="equal")
         ax.axis("off")
-    fig.suptitle(
-        "Example graph pair; exact node mapping and edge judgments are in the CSVs"
+    fig.suptitle("Fear held him back from speaking")
+    fig.text(
+        0.5, 0.035,
+        "The barrier’s material has no emotional counterpart. Five of six source relations are preserved.",
+        ha="center",
     )
     fig.tight_layout(rect=(0, 0, 1, 0.95))
     fig.savefig(dest / "fear_graph_pair.png", dpi=160)

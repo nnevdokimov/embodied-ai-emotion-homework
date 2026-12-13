@@ -1,0 +1,6 @@
+source,relation,target,target_source,target_relation,target_target,status,conflict_type,rationale,context_span,annotator,provenance,annotation_origin
+S05_load,hinders,S05_walking,heaviness,hinders,T05_walking,preserved,,Burden and sadness impede the relevant activity.,After their farewell,AI-assisted coursework draft,generated contextual relation judgment,generated
+S05_carrier,carries,S05_load,T05_carrier,experiences,heaviness,preserved,,Carrying a burden maps to sustained experience of sadness; literal weight is not asserted.,After their farewell,AI-assisted coursework draft,generated contextual relation judgment,generated
+S05_carrier,expends,S05_effort,T05_carrier,expends,T05_effort,preserved,,The experiencer supplies effort.,After their farewell,AI-assisted coursework draft,generated contextual relation judgment,generated
+S05_effort,enables,S05_walking,T05_effort,enables,T05_walking,preserved,,Effort supports continued activity.,After their farewell,AI-assisted coursework draft,generated contextual relation judgment,generated
+S05_helper,reduces,S05_load,T05_helper,reduces,heaviness,preserved,,Assistance reduces the burden in the stated context.,After their farewell,AI-assisted coursework draft,generated contextual relation judgment,generated

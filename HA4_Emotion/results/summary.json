@@ -3,7 +3,7 @@
   "distinct_metaphorical_contexts": 12,
   "poor_mapping_controls": 2,
   "literal_controls": 2,
-  "strict_profile_reversals": 2,
+  "strict_profile_reversals": 8,
   "evaluated_profile_comparisons": 360,
   "skipped_profile_comparisons": 0,
   "profile_comparison_excluded_case_ids": [],

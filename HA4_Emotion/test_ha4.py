@@ -13,6 +13,7 @@ from analyze import diagnostics, pearson, permutation_p, ranks
 from score_metaphors import (
     BASE,
     evaluate,
+    load_cases,
     read_csv,
     ratio,
     validate_weights,
@@ -84,6 +85,30 @@ class HA4Tests(unittest.TestCase):
         s = self.score("load_literal")
         self.assertEqual(s["use_type"], "literal")
         self.assertEqual([s[k] for k in ["P", "Cov", "NC"]], [1, 1, 1])
+
+    def test_graph_sensitivity_cannot_replace_the_first_run(self):
+        before = self.score("fear_resistance")
+        variants = {c["id"]: c for c in load_cases(reviewed=True)}
+        after = evaluate(variants["fear_resistance"])[0]
+        self.assertAlmostEqual(before["P"], 5 / 6)
+        self.assertEqual(after["P"], 1)
+        for k in ("preserved_source_edges", "Cov", "NC", "node_coverage_baseline"):
+            self.assertEqual(before[k], after[k])
+        self.assertEqual(self.score("fear_resistance"), before)
+
+    def test_controls_share_selected_source_edges_in_both_runs(self):
+        def edges(case):
+            return {
+                (r["source"], r["relation"], r["target"])
+                for r in read_csv(BASE / case["source_graph"])
+                if r["scope"] == "selected"
+            }
+
+        for reviewed in (False, True):
+            cases = {c["id"]: c for c in load_cases(reviewed=reviewed)}
+            for c in cases.values():
+                if c.get("control_of"):
+                    self.assertEqual(edges(c), edges(cases[c["control_of"]]))
 
     def test_omissions_are_not_conflicts(self):
         s = self.score("anxiety_blockage")

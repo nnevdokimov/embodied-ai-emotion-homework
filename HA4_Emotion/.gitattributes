@@ -1,0 +1,2 @@
+# Preserve the CSV bytes recorded in the submission manifest.
+*.csv -text

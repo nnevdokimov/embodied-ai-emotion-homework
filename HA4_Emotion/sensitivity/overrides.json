@@ -1,0 +1,43 @@
+{
+  "fear_resistance": {
+    "source_graph": "sensitivity/04_fear_resistance/source_graph.csv",
+    "edge_tests": "sensitivity/04_fear_resistance/edge_tests.csv"
+  },
+  "fear_bad_mapping": {
+    "source_graph": "sensitivity/04_fear_resistance/source_graph.csv",
+    "edge_tests": "sensitivity/14_fear_bad_mapping/edge_tests.csv"
+  },
+  "heaviness_load": {
+    "source_graph": "sensitivity/05_heaviness_load/source_graph.csv",
+    "edge_tests": "sensitivity/05_heaviness_load/edge_tests.csv"
+  },
+  "load_literal": {
+    "source_graph": "sensitivity/16_load_literal/source_graph.csv",
+    "target_graph": "sensitivity/16_load_literal/target_graph.csv",
+    "mapping": "sensitivity/16_load_literal/mapping.csv",
+    "edge_tests": "sensitivity/16_load_literal/edge_tests.csv"
+  },
+  "nostalgia_pull": {
+    "source_graph": "sensitivity/09_nostalgia_pull/source_graph.csv",
+    "edge_tests": "sensitivity/09_nostalgia_pull/edge_tests.csv"
+  },
+  "resentment_wedge": {
+    "source_graph": "sensitivity/10_resentment_wedge/source_graph.csv",
+    "edge_tests": "sensitivity/10_resentment_wedge/edge_tests.csv"
+  },
+  "rage_counterforce": {
+    "source_graph": "sensitivity/07_rage_counterforce/source_graph.csv",
+    "edge_tests": "sensitivity/07_rage_counterforce/edge_tests.csv",
+    "mapping": "sensitivity/07_rage_counterforce/mapping.csv"
+  },
+  "joy_lift": {
+    "source_graph": "sensitivity/11_joy_lift/source_graph.csv",
+    "target_graph": "sensitivity/11_joy_lift/target_graph.csv",
+    "mapping": "sensitivity/11_joy_lift/mapping.csv",
+    "edge_tests": "sensitivity/11_joy_lift/edge_tests.csv"
+  },
+  "anger_good": {
+    "target_graph": "sensitivity/02_anger_boiled_over/target_graph.csv",
+    "edge_tests": "sensitivity/02_anger_boiled_over/edge_tests.csv"
+  }
+}

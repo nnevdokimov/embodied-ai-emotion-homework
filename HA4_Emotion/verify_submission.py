@@ -94,12 +94,10 @@ def verify():
                 )
             graphs[name] = {triple(r) for r in data if r["scope"] == "selected"}
         source, target = graphs["source_graph"], graphs["target_graph"]
-        assert not any(
-            e[1] in {"made_of", "has_mass", "has_energy"} for e in source
-        ), "Arbitrary physical properties are not primary scope."
-        if c.get("review_revision") and c["id"] not in {
-            "anger_good",
-            "fear_bad_mapping",
+        # The seminar examples use abbreviated evidence, including ellipses.
+        if c["id"] not in {
+            "bottled_good", "anger_good", "flood_good",
+            "bottled_bad_mapping", "bottled_literal_context",
         }:
             for r in rows(BASE / c["target_graph"]):
                 if r["scope"] == "selected":
@@ -185,9 +183,41 @@ def verify():
         w = weights[r["profile"]]
         same(r["H"], sum(float(s[k]) * v for k, v in zip(["P", "Cov", "NC"], w)))
 
+    # Check every field against the two independent first-run exports, including
+    # raw denominators, both baselines and the alternative preservation rule.
+    for stem in ("scores", "weight_sensitivity"):
+        expected = rows(BASE / f"data/pre_review_{stem}.csv")
+        observed = rows(BASE / f"results/{stem}.csv")
+        assert len(observed) == len(expected)
+        for old, new in zip(expected, observed):
+            assert old.keys() == new.keys()
+            for key, value in old.items():
+                if new[key] != value:
+                    same(new[key], float(value))
+
+    reviewed = rows(BASE / "results/reviewed/weight_sensitivity.csv")
+    assert len(reviewed) == len(sensitivity)
+    review_scores = {r["case_id"]: r for r in rows(BASE / "results/reviewed/scores.csv")}
+    assert set(review_scores) == set(saved)
+    for r, original in zip(reviewed, sensitivity):
+        for key in ("case_id", "profile", "alpha", "beta", "gamma"):
+            assert r[key] == original[key]
+        row = review_scores[r["case_id"]]
+        terms = zip(("P", "Cov", "NC"), weights[r["profile"]])
+        same(r["H"], sum(float(row[k]) * w for k, w in terms))
+    deltas = rows(BASE / "results/review_score_comparison.csv")
+    for records, column in [(sensitivity, "before_H"), (reviewed, "reviewed_H")]:
+        balanced = {
+            r["case_id"]: float(r["H"]) for r in records if r["profile"] == "balanced"
+        }
+        assert len(deltas) == len(balanced) == len(saved)
+        assert {r["case_id"] for r in deltas} == set(saved)
+        for r in deltas:
+            same(r[column], balanced[r["case_id"]])
+            same(r["delta"], float(r["reviewed_H"]) - float(r["before_H"]))
+
     # 3. Check the delivered interpretation, review history and executed notebook.
     assert len((BASE / "interpretation.md").read_text().split()) == 300
-    assert (BASE / "data/pre_review_scores.csv").exists()
     assert (BASE / "data/review_changes.csv").exists()
     comparisons = rows(BASE / "data/qualitative_comparisons.csv")
     assert comparisons and all(
@@ -242,7 +272,7 @@ def verify():
     print(
         (
             "Independent checks passed: 12 metaphor contexts + 4 "
-            "controls, 48 weighted scores, 300 words, executed notebook, "
+            "controls, 48 scores per graph version, 300 words, executed notebook, "
             "3 live resource triples, 20 executed wordfreq terms."
         )
     )

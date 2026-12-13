@@ -1,26 +1,24 @@
-# Independent review and revision record
+# How the two graph versions are related
 
-Three separate agents audited the original package: (1) exact lecture requirements/methodology, (2) all twelve primary semantic graphs/mappings and resource provenance, (3) code, numerical reproduction, notebook and ZIP. They were instructed to inspect independently and initially made no changes.
+## First calculation
 
-## Findings and disposition
+The original [component counts](data/pre_review_scores.csv) and [three weight profiles](data/pre_review_weight_sensitivity.csv) are the reference for the main experiment. We retain the source relations selected at that point, including details that have no target counterpart. This follows the scope rule on Class 05 slide 18.
 
-| Finding | Original issue | Reviewed correction |
+The repository contained these numerical exports, a [change log](data/review_changes.csv) and the reviewed graphs. The log uses “primary graph” for the reviewed version, which we now use only for sensitivity analysis. The original ZIP was unavailable. Its recorded [hash](data/review_baseline.json) identifies the archive but cannot recover the input rows. We reversed the documented changes to reconstruct an executable representation. The first-run tables are used for verification only. The scorer calculates every result from the supplied graphs, mappings and edge tests.
+
+| Case | Main representation | Later sensitivity check |
 | --- | --- | --- |
-| P2: primary source scope | Imagined steel/wood/material/mass and an energy property reduced P without a relevant contextual role | Excluded arbitrary physical attributes; replaced rage energy with the effort implied by fighting the urge; kept original outputs for comparison |
-| P2: missing UP-DOWN relation | Joy had absolute ground coordinates but no ending-height > starting-height comparison | Added `higher_than`→`improves_on` and a physical lifting cause→joy mapping; no weight or qualitative-label fitting |
-| P2: non-local target evidence | Evidence for helper/memory/support relations repeated the short metaphor phrase instead of the supporting clause | Exact sentence substrings and explicit assertion/inference/potential statuses in the reviewed target tables |
-| P2: undefined diagnostics | Scorer legitimately returned undefined H, but diagnostic regression crashed; constant frequency also divided by zero | Finite-pair selection with exclusions/actual n; explicit null correlations and residualization; guarded profile/scope comparisons and plots; two integration tests |
-| P3: anger causality | `triggers anger` could imply onset, although the sentence describes boiling over | Narrowed to inferred `intensifies` existing anger |
-| Clarification: qualitative mismatch | A label “coherent” alone did not define a numerical disagreement | Explicit post-review approximate qualitative tie between flood and anger, with its generated/post-hoc status and a graph-level explanation |
+| Fear and reversed fear | The barrier is made of steel. The material has no target role. | Omit material in both mappings. |
+| Heaviness and literal backpack | A load has mass. Mass maps only in the literal control. | Omit mass on both sides of the literal pair and from the metaphor source. |
+| Nostalgia and resentment | The attracted object is metal and the wedge is wooden. Neither material transfers. | Omit both material properties. |
+| Rage | An impulse has energy. The energy has no mapped counterpart. | Replace energy with effort exerted by the person and map it to the effort of resisting the urge. |
+| Joy | Both heights are above ground. The reference plane has no emotional counterpart. | Compare the two heights directly and map a lifting cause to joy. |
+| Anger | Keep the seminar’s `triggers` relation as an inference about the outburst. | Use `intensifies` to avoid implying the onset of anger. |
 
-## Version history and numerical evidence
+The log specifies both absolute heights in the joy source but does not identify every original target predicate. We used `woman experiences joy` as an inferred, uncovered relation in place of the later `improves_on` comparison. The first export records six target relations with three covered. Several predicates could satisfy those counts. The reconstructed wording and role labels are therefore uncertain. Restored rows carry provenance in the CSVs.
 
-The original delivered `HA4_Emotion_2026-12-13.zip` remains unchanged outside this package. Its SHA-256 is recorded in `data/review_baseline.json`. `data/pre_review_scores.csv` and `pre_review_weight_sensitivity.csv` preserve the original outputs; `data/review_changes.csv` records the seven input-level corrections. `results/review_score_comparison.csv` shows every before/after H, including unchanged cases.
+## Graph sensitivity
 
-These are post-review representation corrections, not a preregistered scope or an outcome-blind study. Weights and qualitative case labels were not tuned. The corrected functional scope is primary; the original supplied configuration remains the stress-test version, rather than silently disappearing.
+The [overrides](sensitivity/overrides.json) select the post-review graphs and matching edge tests. All other inputs are shared. Both runs use the same code and weights. [The comparison](results/review_score_comparison.csv) shows the balanced scores side by side. The reviewed run reproduces the component scores and all 48 weighted results from Git revision `b752507`. The literal load control uses the backpack example for its context and schema anchor. These changes were proposed after seeing the first results, so they are exploratory.
 
-## Verification
-
-The initial reviewers independently reproduced the sixteen-case arithmetic, 48 weighted scores, correlations, 13 tests, executed notebook and original ZIP. The revised implementation adds two integration tests, for **15 tests**. A follow-up semantic review confirmed the new central schema relation, source eligibility, exact evidence, and synchronized literal control, with no remaining blocking semantic contradictions in the delivered CSV/config.
-
-Final notebook/ZIP and content checks are repeated on the revised package after this review. These checks establish consistency and reproducibility on the available data. They do not turn AI-generated case judgments into independent human annotation or prove cognitive validity.
+The first-run counts, baselines and all 48 weighted results agree with the archived numerical exports. This verifies numerical reproduction only. The team’s comparison of the flood and anger metaphors is separate from the AI-assisted graph annotations.
